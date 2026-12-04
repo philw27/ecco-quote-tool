@@ -122,7 +122,7 @@ window.ECCO_BOILER_PRICES = {
   }
  },
  "adds": {
-  "lpgKit": 0.0,
+  "lpgKit": 150.0,
   "positionSameRoomNew": 350.0,
   "positionOtherRoom": 600.0,
   "positionLoft": 800.0,
