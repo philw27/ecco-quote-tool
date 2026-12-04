@@ -227,6 +227,25 @@ body::before {
 .filter-txt { font-size: 12px; color: var(--slate); flex: 1; }
 .filter-edit { font-size: 12px; color: var(--blue); font-weight: 600; cursor: pointer; flex-shrink: 0; }
 
+
+/* Sheet-driven results */
+.res-assume { background:var(--white); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin-bottom:14px; font-size:13px; line-height:1.55; color:var(--slate); font-family:'DM Sans',sans-serif; }
+.res-assume b { color:var(--navy); }
+.res-assume ul { margin:6px 0 0 18px; padding:0; }
+.res-nopr { background:var(--white); border:2px solid var(--line); border-radius:16px; padding:22px 18px; margin-bottom:16px; text-align:center; font-family:'DM Sans',sans-serif; }
+.res-nopr h3 { margin:0 0 8px; color:var(--navy); font-size:1.1rem; }
+.res-nopr p { margin:0 0 16px; color:var(--slate); font-size:14px; line-height:1.55; }
+.addons-card { background:var(--white); border:1px solid var(--line); border-radius:16px; padding:16px 16px 6px; margin-bottom:16px; font-family:'DM Sans',sans-serif; }
+.addons-card h3 { margin:0 0 4px; color:var(--navy); font-size:1rem; }
+.addons-card .ad-sub { margin:0 0 10px; color:var(--muted); font-size:12.5px; }
+.ad-row { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:11px 0; border-top:1px solid var(--line); font-size:14px; color:var(--navy); }
+.ad-row .ad-p { color:var(--slate); font-size:13px; white-space:nowrap; }
+.ad-row label { display:flex; align-items:center; gap:10px; cursor:pointer; flex:1; }
+.ad-row input[type=checkbox] { width:20px; height:20px; flex-shrink:0; }
+.ad-step { display:flex; align-items:center; gap:10px; }
+.ad-step button { width:32px; height:32px; border-radius:50%; border:1px solid var(--line); background:#fff; font-size:18px; color:var(--navy); cursor:pointer; }
+.ad-step span { min-width:18px; text-align:center; font-weight:600; }
+
 /* Product card */
 .pc {
   background: var(--white);
@@ -594,51 +613,51 @@ h2.qtitle,h2.q{margin-top:0}
 </div>
 
 <!-- ══ S4: Bathtubs ══ -->
-<div class="scr" id="s4">
+<div class="scr" data-key="bath" id="s4">
 <div class="qcard">
   <h2 class="qtitle">How many <span class="hl">baths</span> are there, or will there be?</h2>
   <div class="opts" style="margin-top:20px;">
-    <div class="opt" onclick="go(5)"><div class="otext"><div class="oname">No bathtubs</div></div></div>
-    <div class="opt" onclick="go(5)"><div class="otext"><div class="oname">1 bathtub</div></div></div>
-    <div class="opt" onclick="go(5)"><div class="otext"><div class="oname">2 bathtubs</div></div></div>
-    <div class="opt" onclick="go(5)"><div class="otext"><div class="oname">3 or more</div></div></div>
+    <div class="opt" data-v="0" onclick="go(5)"><div class="otext"><div class="oname">No bathtubs</div></div></div>
+    <div class="opt" data-v="1" onclick="go(5)"><div class="otext"><div class="oname">1 bathtub</div></div></div>
+    <div class="opt" data-v="2" onclick="go(5)"><div class="otext"><div class="oname">2 bathtubs</div></div></div>
+    <div class="opt" data-v="3" onclick="go(5)"><div class="otext"><div class="oname">3 or more</div></div></div>
   </div>
 </div>
 </div>
 
 <!-- ══ S5: Showers ══ -->
-<div class="scr" id="s5">
+<div class="scr" data-key="shower" id="s5">
 <div class="qcard">
   <h2 class="qtitle">How many <span class="hl">stand-alone showers</span> are there, or will there be?</h2>
   <div class="opts" style="margin-top:20px;">
-    <div class="opt" onclick="go(6)"><div class="otext"><div class="oname">No separate showers</div></div></div>
-    <div class="opt" onclick="go(6)"><div class="otext"><div class="oname">1 shower</div></div></div>
-    <div class="opt" onclick="go(6)"><div class="otext"><div class="oname">2 or more</div></div></div>
+    <div class="opt" data-v="0" onclick="go(6)"><div class="otext"><div class="oname">No separate showers</div></div></div>
+    <div class="opt" data-v="1" onclick="go(6)"><div class="otext"><div class="oname">1 shower</div></div></div>
+    <div class="opt" data-v="2" onclick="go(6)"><div class="otext"><div class="oname">2 or more</div></div></div>
   </div>
 </div>
 </div>
 
 <!-- ══ S6: Radiators ══ -->
-<div class="scr" id="s6">
+<div class="scr" data-key="rad" id="s6">
 <div class="qcard">
   <h2 class="qtitle">Roughly how many <span class="hl">radiators</span> are there?</h2>
   <div class="opts" style="margin-top:20px;">
-    <div class="opt" onclick="go(7)"><div class="otext"><div class="oname">0–5 radiators</div></div></div>
-    <div class="opt" onclick="go(7)"><div class="otext"><div class="oname">6–9 radiators</div></div></div>
-    <div class="opt" onclick="go(7)"><div class="otext"><div class="oname">10–13 radiators</div></div></div>
-    <div class="opt" onclick="go(7)"><div class="otext"><div class="oname">14–16 radiators</div></div></div>
-    <div class="opt" onclick="go(7)"><div class="otext"><div class="oname">17+ radiators</div></div></div>
+    <div class="opt" data-v="7" onclick="go(7)"><div class="otext"><div class="oname">Up to 7 radiators</div></div></div>
+    <div class="opt" data-v="10" onclick="go(7)"><div class="otext"><div class="oname">8 to 10 radiators</div></div></div>
+    <div class="opt" data-v="13" onclick="go(7)"><div class="otext"><div class="oname">11 to 13 radiators</div></div></div>
+    <div class="opt" data-v="16" onclick="go(7)"><div class="otext"><div class="oname">14 to 16 radiators</div></div></div>
+    <div class="opt" data-v="17" onclick="go(7)"><div class="otext"><div class="oname">17 or more radiators</div></div></div>
   </div>
 </div>
 </div>
 
 <!-- ══ S7: Boiler type ══ -->
-<div class="scr" id="s7">
+<div class="scr" data-key="type" id="s7">
 <div class="qcard">
   <h2 class="qtitle">Which <span class="hl">kind</span> of boiler is in your home now?</h2>
   <div class="qhelper"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="7"/><path d="M8 7v4M8 5v.5"/></svg>How to find out</div>
   <div class="opts">
-    <div class="opt" onclick="go(8)">
+    <div class="opt" data-v="combi" onclick="go(8)">
       <div class="oico">
         <svg width="38" height="46" viewBox="0 0 38 46" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
           <rect x="5" y="3" width="28" height="36" rx="3"/>
@@ -653,7 +672,7 @@ h2.qtitle,h2.q{margin-top:0}
       <div class="otext"><div class="oname">Combi</div><div class="odesc">No separate hot water tank</div></div>
       <div class="odiv"></div><div class="oinfo">i</div>
     </div>
-    <div class="opt" onclick="go(8)">
+    <div class="opt" data-v="system" onclick="go(8)">
       <div class="oico">
         <svg width="44" height="46" viewBox="0 0 44 46" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
           <rect x="2" y="6" width="18" height="28" rx="2"/>
@@ -668,7 +687,7 @@ h2.qtitle,h2.q{margin-top:0}
       <div class="otext"><div class="oname">System</div><div class="odesc">Has a hot water cylinder</div></div>
       <div class="odiv"></div><div class="oinfo">i</div>
     </div>
-    <div class="opt" onclick="go(8)">
+    <div class="opt" data-v="regular" onclick="go(8)">
       <div class="oico">
         <svg width="44" height="46" viewBox="0 0 44 46" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
           <rect x="2" y="8" width="18" height="26" rx="2"/>
@@ -683,7 +702,7 @@ h2.qtitle,h2.q{margin-top:0}
       <div class="otext"><div class="oname">Standard / Regular</div><div class="odesc">Tank and hot water cylinder</div></div>
       <div class="odiv"></div><div class="oinfo">i</div>
     </div>
-    <div class="opt" onclick="go(8)">
+    <div class="opt" data-v="back" onclick="go(8)">
       <div class="oico">
         <svg width="38" height="46" viewBox="0 0 38 46" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
           <rect x="5" y="16" width="28" height="24" rx="2"/>
@@ -701,11 +720,11 @@ h2.qtitle,h2.q{margin-top:0}
 </div>
 
 <!-- ══ S8: Fuel ══ -->
-<div class="scr" id="s8">
+<div class="scr" data-key="fuel" id="s8">
 <div class="qcard">
   <h2 class="qtitle">What does your boiler <span class="hl">run on</span>?</h2>
   <div class="opts" style="margin-top:20px;">
-    <div class="opt" onclick="go(9)">
+    <div class="opt" data-v="gas" onclick="go(9)">
       <div class="oico">
         <svg width="36" height="44" viewBox="0 0 36 44" fill="none" stroke="#0b1e38" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
           <path d="M18 4c0 0-10 12-10 20a10 10 0 0020 0C28 16 18 4 18 4z"/>
@@ -715,7 +734,7 @@ h2.qtitle,h2.q{margin-top:0}
       <div class="otext"><div class="oname">Gas</div></div>
       <div class="odiv"></div><div class="oinfo">i</div>
     </div>
-    <div class="opt" onclick="go(9)">
+    <div class="opt" data-v="lpg" onclick="go(9)">
       <div class="oico">
         <svg width="36" height="44" viewBox="0 0 36 44" fill="none" stroke="#0b1e38" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
           <path d="M18 4c0 0-10 12-10 20a10 10 0 0020 0C28 16 18 4 18 4z"/>
@@ -725,7 +744,7 @@ h2.qtitle,h2.q{margin-top:0}
       <div class="otext"><div class="oname">LPG</div></div>
       <div class="odiv"></div><div class="oinfo">i</div>
     </div>
-    <div class="opt" onclick="go(9)">
+    <div class="opt" data-v="oil" onclick="go(9)">
       <div class="oico">
         <svg width="36" height="44" viewBox="0 0 36 44" fill="none" stroke="#0b1e38" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
           <path d="M18 6c0 0-12 14-12 22a12 12 0 0024 0C30 20 18 6 18 6z"/>
@@ -846,12 +865,12 @@ h2.qtitle,h2.q{margin-top:0}
 </div>
 
 <!-- ══ S12: Flue ══ -->
-<div class="scr" id="s12">
+<div class="scr" data-key="flue" id="s12">
 <div class="qcard">
   <h2 class="qtitle">Does the <span class="hl">flue</span> go out through the wall or the roof?</h2>
   <div class="qhelper"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="7"/><path d="M8 7v4M8 5v.5"/></svg>How to find your flue</div>
   <div class="opts">
-    <div class="opt" onclick="go(13)">
+    <div class="opt" data-v="roof" onclick="go(13)">
       <div class="oico">
         <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
           <path d="M4 26L22 8l18 18v14H4V26z"/>
@@ -862,7 +881,7 @@ h2.qtitle,h2.q{margin-top:0}
       </div>
       <div class="otext"><div class="oname">Roof</div></div>
     </div>
-    <div class="opt" onclick="go(13)">
+    <div class="opt" data-v="wall" onclick="go(13)">
       <div class="oico">
         <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
           <rect x="2" y="6" width="30" height="38" rx="1"/>
@@ -894,122 +913,14 @@ h2.qtitle,h2.q{margin-top:0}
 
   <div class="filter-bar">
     <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="7"/><path d="M8 7v4M8 5v.5"/></svg>
-    <span class="filter-txt">10–13 radiators · 3 beds · 1 shower · 1 bath</span>
-    <span class="filter-edit">Edit</span>
+    <span class="filter-txt" id="filter-txt">Your answers</span>
+    <span class="filter-edit" onclick="go(1)">Edit</span>
   </div>
 
-  <!-- Worcester Bosch — featured -->
-  <div class="pc featured" onclick="pick('Worcester Bosch Greenstar 4000 25kW','£2,495','£32.18')">
-    <div class="pc-banner">⭐ Ecco's pick for most homes</div>
-    <div class="pc-img">
-      <div class="pc-brand">
-        <div class="pc-brand-name">Worcester<br>Bosch</div>
-      </div>
-      <div class="boiler-wrap">
-        <svg width="110" height="130" viewBox="0 0 90 110" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <!-- Main body -->
-          <rect x="12" y="10" width="66" height="80" rx="6" fill="white" stroke="#c8d2de" stroke-width="1"/>
-          <!-- Top cap / header panel -->
-          <rect x="12" y="10" width="66" height="20" rx="6" fill="#eceff4" stroke="#c8d2de" stroke-width="1"/>
-          <!-- Display screen -->
-          <rect x="26" y="15" width="38" height="10" rx="2" fill="#0b1e38" opacity=".07"/>
-          <rect x="30" y="17" width="20" height="6" rx="1" fill="#0b1e38" opacity=".07"/>
-          <!-- Dial circle -->
-          <circle cx="45" cy="64" r="18" fill="#f4f6f9" stroke="#b8c4d0" stroke-width="1.2"/>
-          <circle cx="45" cy="64" r="11" fill="white" stroke="#c8d2de" stroke-width="1"/>
-          <circle cx="45" cy="64" r="4" fill="#dce3ea"/>
-          <!-- Pipes bottom -->
-          <rect x="27" y="90" width="7" height="16" rx="2.5" fill="#e2e8ef" stroke="#b8c4d0" stroke-width="1"/>
-          <rect x="38" y="90" width="7" height="16" rx="2.5" fill="#e2e8ef" stroke="#b8c4d0" stroke-width="1"/>
-          <rect x="49" y="90" width="7" height="16" rx="2.5" fill="#e2e8ef" stroke="#b8c4d0" stroke-width="1"/>
-          <!-- Side flanges -->
-          <rect x="5" y="20" width="7" height="9" rx="1.5" fill="#e2e8ef" stroke="#b8c4d0" stroke-width="1"/>
-          <rect x="78" y="20" width="7" height="9" rx="1.5" fill="#e2e8ef" stroke="#b8c4d0" stroke-width="1"/>
-          <!-- Screws -->
-          <circle cx="20" cy="32" r="2" fill="#dce3ea"/>
-          <circle cx="70" cy="32" r="2" fill="#dce3ea"/>
-        </svg>
-      </div>
-    </div>
-    <div class="pc-body">
-      <div class="pc-name">Worcester Bosch Greenstar 4000 25kW</div>
-      <div class="pc-pills">
-        <span class="pill pill-amber">Widely fitted</span>
-      </div>
-      <div class="pc-feats">
-        <div class="feat">
-          <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><path d="M5.5 8.5l2 2 3-4"/></svg>
-          Manufacturer warranty: 10 years
-        </div>
-        <div class="feat">
-          <svg viewBox="0 0 16 16"><path d="M4 8c0-2.5 1.8-4.5 4-5"/><path d="M8 8v2.5l1.5 1.5"/><circle cx="8" cy="8" r="5.5"/></svg>
-          Hot water: up to 10.2 litres a minute
-        </div>
-        <div class="feat">
-          <svg viewBox="0 0 16 16"><path d="M8 2c0 3-3.5 5-3.5 8a3.5 3.5 0 007 0C11.5 7 8 5 8 2z"/></svg>
-          Heating output: 24kW
-        </div>
-        <div class="feat-plain">
-          <svg viewBox="0 0 16 16" stroke-linecap="round"><rect x="2" y="3" width="12" height="10" rx="1"/><path d="M5 3V2M11 3V2M2 7h12"/></svg>
-          Size: 400 wide, 300 deep, 720 high (mm)
-        </div>
-      </div>
-      <div class="pc-included" style="text-decoration:none;cursor:default">Installation is part of the guide price. Your installer confirms the detail.</div>
-    </div>
-    <div class="pc-price">
-      <div class="pc-price-lbl">Guide price, confirmed by your installer:</div>
-      <div class="pc-price-main">
-        <div class="pc-price-today">£2,495</div>
-      </div>
-      <button class="pc-btn">Request this boiler →</button>
-    </div>
-  </div>
-
-  <!-- Vaillant -->
-  <div class="pc" onclick="pick('Vaillant ecoFIT Pure 825 25kW','£2,295','£29.68')">
-    <div class="pc-img">
-      <div class="pc-brand">
-        <div class="pc-brand-name">Vaillant</div>
-      </div>
-      <div class="boiler-wrap">
-        <svg width="110" height="130" viewBox="0 0 90 110" fill="none">
-          <rect x="12" y="10" width="66" height="80" rx="6" fill="white" stroke="#c8d2de" stroke-width="1"/>
-          <rect x="12" y="10" width="66" height="20" rx="6" fill="#eceff4" stroke="#c8d2de" stroke-width="1"/>
-          <rect x="26" y="15" width="38" height="10" rx="2" fill="#0b1e38" opacity=".06"/>
-          <circle cx="45" cy="64" r="18" fill="#f4f6f9" stroke="#b8c4d0" stroke-width="1.2"/>
-          <circle cx="45" cy="64" r="11" fill="white" stroke="#c8d2de" stroke-width="1"/>
-          <circle cx="45" cy="64" r="4" fill="#dce3ea"/>
-          <rect x="27" y="90" width="7" height="16" rx="2.5" fill="#e2e8ef" stroke="#b8c4d0" stroke-width="1"/>
-          <rect x="49" y="90" width="7" height="16" rx="2.5" fill="#e2e8ef" stroke="#b8c4d0" stroke-width="1"/>
-          <rect x="5" y="20" width="7" height="9" rx="1.5" fill="#e2e8ef" stroke="#b8c4d0" stroke-width="1"/>
-          <rect x="78" y="20" width="7" height="9" rx="1.5" fill="#e2e8ef" stroke="#b8c4d0" stroke-width="1"/>
-          <circle cx="20" cy="32" r="2" fill="#dce3ea"/>
-          <circle cx="70" cy="32" r="2" fill="#dce3ea"/>
-        </svg>
-      </div>
-    </div>
-    <div class="pc-body">
-      <div class="pc-name">Vaillant ecoFIT Pure 825 25kW</div>
-      <div class="pc-pills">
-        <span class="pill pill-amber">Widely fitted</span>
-        <span class="pill pill-grey">Compact model</span>
-      </div>
-      <div class="pc-feats">
-        <div class="feat"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><path d="M5.5 8.5l2 2 3-4"/></svg>Manufacturer warranty: 10 years</div>
-        <div class="feat"><svg viewBox="0 0 16 16"><path d="M4 8c0-2.5 1.8-4.5 4-5"/><path d="M8 8v2.5l1.5 1.5"/><circle cx="8" cy="8" r="5.5"/></svg>Hot water: up to 10.4 litres a minute</div>
-        <div class="feat"><svg viewBox="0 0 16 16"><path d="M8 2c0 3-3.5 5-3.5 8a3.5 3.5 0 007 0C11.5 7 8 5 8 2z"/></svg>Heating output: 18kW</div>
-        <div class="feat-plain"><svg viewBox="0 0 16 16" stroke-linecap="round"><rect x="2" y="3" width="12" height="10" rx="1"/><path d="M5 3V2M11 3V2M2 7h12"/></svg>Size: 390 wide, 295 deep, 702 high (mm)</div>
-      </div>
-      <div class="pc-included" style="text-decoration:none;cursor:default">Installation is part of the guide price. Your installer confirms the detail.</div>
-    </div>
-    <div class="pc-price">
-      <div class="pc-price-lbl">Guide price, confirmed by your installer:</div>
-      <div class="pc-price-main">
-        <div class="pc-price-today">£2,295</div>
-      </div>
-      <button class="pc-btn">Request this boiler →</button>
-    </div>
-  </div>
+  <div class="res-assume" id="res-assume"></div>
+  <div id="res-nopr" class="res-nopr" style="display:none"></div>
+  <div id="res-cards"></div>
+  <div class="addons-card" id="res-addons" style="display:none"></div>
 
   <!-- Engineer review -->
   <div class="eng">
@@ -1108,12 +1019,13 @@ h2.qtitle,h2.q{margin-top:0}
 <div class="cta" id="cta">
   <div class="cta-lhs">
     <span class="cta-from">Your guide price</span>
-    <span class="cta-amount" id="cta-amt">£2,495</span>
+    <span class="cta-amount" id="cta-amt"></span>
   </div>
   <button class="cta-btn" onclick="sendLead(this)">Send my request</button>
 </div>
 
 <script src="js/ecco-leads.js"></script>
+<script src="js/boiler-prices.js"></script>
 <script>
 let step = 1;
 const TOTAL = 15;
@@ -1203,25 +1115,138 @@ function go(n) {
   const cta = document.getElementById('cta');
   cta.style.display = n === 15 ? 'flex' : 'none';
   if (n === 15) {
-    document.getElementById('cta-amt').textContent = chosenPrice || '£2,495';
+    document.getElementById('cta-amt').textContent = chosenPrice;
+    document.querySelector('#cta .cta-lhs').style.display = chosenPrice ? 'flex' : 'none';
   }
 
+  if (n === 14) renderResults();
   updateJourney(n);
 }
 
 function goBack() { if (step > 1) go(step - 1); }
 
-function pick(name, price, monthly) {
-  chosenProduct = name; chosenPrice = price;
-  document.getElementById('conf-p').textContent = name;
-  document.getElementById('conf-price').textContent = price;
+/* ---------- Boiler pricing (table generated from the master sheet: js/boiler-prices.js) ---------- */
+var PT = window.ECCO_BOILER_PRICES;
+var Q = {}, QT = {};                     // answers by key, and the label text shown
+var X = { smart: false, flush: false, trv: 0, rads: 0 };
+var TYPE_LABEL = { combi: 'Combi', system: 'System', regular: 'Regular' };
+var results = [];
+
+document.addEventListener('click', function (e) {
+  var o = e.target.closest && e.target.closest('.scr[data-key] .opt');
+  if (!o) return;
+  var k = o.closest('.scr').getAttribute('data-key');
+  Q[k] = o.getAttribute('data-v');
+  var nm = o.querySelector('.oname'); QT[k] = nm ? nm.textContent.trim() : '';
+}, true);
+
+function gbp(n) { return '£' + Math.round(n).toLocaleString('en-GB'); }
+function sizeNow() {
+  var bathrooms = (+Q.bath || 0) + (+Q.shower || 0);
+  var rads = +Q.rad || 0;
+  return (bathrooms < PT.sizeRule.largeFromBathrooms && rads <= PT.sizeRule.smallMaxRadiators) ? 'small' : 'large';
+}
+function autoAdds() {
+  var a = 0, notes = [];
+  if (Q.fuel === 'lpg' && PT.adds.lpgKit) { a += PT.adds.lpgKit; notes.push('LPG conversion kit'); }
+  if (Q.flue === 'roof') { a += PT.adds.flueVertical; notes.push('vertical (roof) flue'); }
+  return { total: a, notes: notes };
+}
+function extrasTotal() {
+  return (X.smart ? PT.adds.smartThermostat : 0) + (X.flush ? PT.adds.powerflush : 0) +
+         X.trv * PT.adds.trvEach + X.rads * PT.adds.radiatorEach;
+}
+function extrasList() {
+  var l = [];
+  if (X.smart) l.push('Smart thermostat');
+  if (X.flush) l.push('Powerflush');
+  if (X.trv) l.push(X.trv + ' x new radiator valve');
+  if (X.rads) l.push(X.rads + ' x new radiator');
+  return l.join(', ');
+}
+function noFixedPrice() { return Q.fuel === 'oil' || Q.type === 'back'; }
+
+function renderResults() {
+  var cards = document.getElementById('res-cards'), nopr = document.getElementById('res-nopr'),
+      add = document.getElementById('res-addons'), asm = document.getElementById('res-assume');
+  var ft = document.getElementById('filter-txt');
+  ft.textContent = [QT.rad, QT.bath, QT.shower].filter(Boolean).join(' · ') || 'Your answers';
+  chosenPrice = ''; chosenProduct = '';
+  if (noFixedPrice() || !Q.type) {
+    cards.innerHTML = ''; add.style.display = 'none'; asm.style.display = 'none'; nopr.style.display = 'block';
+    var why = Q.type === 'back' ? 'a back boiler' : (Q.fuel === 'oil' ? 'an oil boiler' : 'your boiler');
+    nopr.innerHTML = '<h3>We need a quick look before we can price this</h3>' +
+      '<p>We can\'t give a guide price online for ' + why + '. A local installer will contact you to talk it through and arrange a survey. No obligation.</p>' +
+      '<button class="pc-btn" onclick="pickNone()">Send my request &rarr;</button>';
+    return;
+  }
+  nopr.style.display = 'none'; asm.style.display = 'block'; add.style.display = 'block';
+  var size = sizeNow(), ad = autoAdds();
+  results = PT.brands.map(function (b) {
+    var r = PT.boilers[b + '|' + Q.type + '|' + size];
+    return r ? { brand: b, model: r.model, kw: r.kw, warranty: r.warranty, base: r.price + ad.total } : null;
+  }).filter(Boolean).sort(function (x, y) { return x.base - y.base; });
+  var ex = extrasTotal();
+  cards.innerHTML = results.map(function (r, i) {
+    return '<div class="pc' + (i === 0 ? ' featured' : '') + '">' +
+      (i === 0 ? '<div class="pc-banner">Lowest price for your home</div>' : '') +
+      '<div class="pc-img"><div class="pc-brand"><div class="pc-brand-name">' + r.brand + '</div></div>' +
+      '<div class="boiler-wrap"><svg width="110" height="130" viewBox="0 0 90 110" fill="none"><rect x="12" y="10" width="66" height="80" rx="6" fill="white" stroke="#c8d2de"/><rect x="12" y="10" width="66" height="20" rx="6" fill="#eceff4" stroke="#c8d2de"/><circle cx="45" cy="64" r="18" fill="#f4f6f9" stroke="#b8c4d0" stroke-width="1.2"/><circle cx="45" cy="64" r="11" fill="white" stroke="#c8d2de"/><circle cx="45" cy="64" r="4" fill="#dce3ea"/><rect x="27" y="90" width="7" height="16" rx="2.5" fill="#e2e8ef" stroke="#b8c4d0"/><rect x="38" y="90" width="7" height="16" rx="2.5" fill="#e2e8ef" stroke="#b8c4d0"/><rect x="49" y="90" width="7" height="16" rx="2.5" fill="#e2e8ef" stroke="#b8c4d0"/></svg></div></div>' +
+      '<div class="pc-body"><div class="pc-name">' + r.model + '</div>' +
+      '<div class="pc-pills"><span class="pill pill-blue">' + TYPE_LABEL[Q.type] + ' boiler</span></div>' +
+      '<div class="pc-feats">' +
+      '<div class="feat">Output: ' + r.kw + 'kW</div>' +
+      '<div class="feat">Manufacturer warranty: ' + r.warranty + ' years</div>' +
+      '<div class="feat-plain">Includes standard installation, a wireless programmable thermostat and a chemical system flush</div>' +
+      '</div></div>' +
+      '<div class="pc-price"><div class="pc-price-lbl">Guide price including installation and VAT:</div>' +
+      '<div class="pc-price-main"><div class="pc-price-today" id="pp-' + i + '">' + gbp(r.base + ex) + '</div></div>' +
+      '<button class="pc-btn" onclick="pickIdx(' + i + ')">Request this boiler &rarr;</button></div></div>';
+  }).join('');
+  var notes = '<b>This guide price assumes:</b><ul>' +
+    '<li>a like-for-like swap: your new boiler is the same type as the one you have</li>' +
+    '<li>the new boiler goes in the same place' + (Q.flue === 'roof' ? ', with a vertical (roof) flue included' : ', with a flue straight through the wall') + (Q.fuel === 'lpg' && PT.adds.lpgKit ? ' and an LPG conversion kit' : '') + '</li>' +
+    '<li>no scaffold, flue extensions, condensate pump or gas pipe changes</li></ul>' +
+    'Your installer checks all of this and confirms your final price. No surprises.';
+  if (Q.type === 'combi' && ((+Q.bath || 0) + (+Q.shower || 0)) >= 3)
+    notes += '<br><b>Heads up:</b> with 3 or more baths or showers a combi may not keep up, so your installer may suggest a system boiler instead.';
+  asm.innerHTML = notes;
+  add.innerHTML = '<h3>Optional extras</h3><p class="ad-sub">Tick any you want. Your guide price updates.</p>' +
+    '<div class="ad-row"><label><input type="checkbox" onchange="setX(\'smart\',this.checked)"' + (X.smart ? ' checked' : '') + '>Smart thermostat (instead of the wireless programmable one)</label><span class="ad-p">+' + gbp(PT.adds.smartThermostat) + '</span></div>' +
+    '<div class="ad-row"><label><input type="checkbox" onchange="setX(\'flush\',this.checked)"' + (X.flush ? ' checked' : '') + '>Powerflush (instead of the chemical flush)</label><span class="ad-p">+' + gbp(PT.adds.powerflush) + '</span></div>' +
+    '<div class="ad-row"><span>New radiator valves <span class="ad-p">' + gbp(PT.adds.trvEach) + ' each</span></span><span class="ad-step"><button type="button" onclick="stepX(\'trv\',-1)">&minus;</button><span id="x-trv">' + X.trv + '</span><button type="button" onclick="stepX(\'trv\',1)">+</button></span></div>' +
+    '<div class="ad-row"><span>New radiators <span class="ad-p">' + gbp(PT.adds.radiatorEach) + ' each</span></span><span class="ad-step"><button type="button" onclick="stepX(\'rads\',-1)">&minus;</button><span id="x-rads">' + X.rads + '</span><button type="button" onclick="stepX(\'rads\',1)">+</button></span></div>';
+}
+function refreshPrices() {
+  var ex = extrasTotal();
+  results.forEach(function (r, i) { var el = document.getElementById('pp-' + i); if (el) el.textContent = gbp(r.base + ex); });
+}
+function setX(k, v) { X[k] = v; refreshPrices(); }
+function stepX(k, d) { X[k] = Math.max(0, Math.min(k === 'trv' ? 30 : 15, X[k] + d)); document.getElementById('x-' + k).textContent = X[k]; refreshPrices(); }
+
+var chosenExact = 0, chosenMeta = {};
+function pickIdx(i) {
+  var r = results[i], total = r.base + extrasTotal();
+  chosenProduct = r.model; chosenPrice = gbp(total); chosenExact = Math.round(total * 100) / 100;
+  chosenMeta = { brand: r.brand, size: sizeNow(), boiler_type: Q.type, fuel: Q.fuel, flue: Q.flue, extras: extrasList() };
+  document.getElementById('conf-p').textContent = r.model;
+  document.getElementById('conf-price').textContent = chosenPrice + ' (guide, inc VAT)';
+  go(15);
+}
+function pickNone() {
+  chosenProduct = 'No online price: installer survey needed'; chosenPrice = ''; chosenExact = 0;
+  chosenMeta = { boiler_type: Q.type, fuel: Q.fuel, flue: Q.flue };
+  document.getElementById('conf-p').textContent = 'Survey needed before a price can be given';
+  document.getElementById('conf-price').textContent = 'Confirmed by your installer';
   go(15);
 }
 
 function sendLead(btn) {
+  var extra = { chosen_product: chosenProduct, guide_price_inc_vat: chosenPrice, guide_price_exact: chosenExact || '',
+    price_table_date: PT.generated, bathrooms_plus_showers: (+Q.bath || 0) + (+Q.shower || 0), radiators_band: QT.rad || '' };
+  Object.keys(chosenMeta).forEach(function (k) { if (chosenMeta[k]) extra[k] = chosenMeta[k]; });
   EccoLeads.submit({ flow: 'Boiler', contact: document.getElementById('lead-details'), button: btn,
-    extra: { chosen_product: chosenProduct, guide_price: chosenPrice },
-    onSuccess: function () { go(16); } });
+    extra: extra, onSuccess: function () { go(16); } });
 }
 EccoLeads.addConsent(document.getElementById('lead-details'));
 

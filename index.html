@@ -726,9 +726,9 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
         <div class="svc-body">
           <span class="svc-tag t-boiler">Most popular</span>
           <h3 class="h3">New Boiler</h3>
-          <p class="svc-desc">A-rated combi or system boiler, fully installed and commissioned. Worcester Bosch and Vaillant available.</p>
+          <p class="svc-desc">A-rated combi or system boiler, fully installed and commissioned. Worcester Bosch, Baxi and Glow-worm options.</p>
           <div class="svc-foot">
-            <div><div class="svc-from-lbl">Guide price from</div><div class="svc-price">£1,795</div></div>
+            <div><div class="svc-from-lbl">Guide price from</div><div class="svc-price" id="boiler-from">£1,861</div></div>
             <span class="svc-cta">Get a guide price →</span>
           </div>
         </div>
@@ -950,5 +950,7 @@ document.addEventListener('click', function(e) {
   }
 });
 </script>
+<script src="js/boiler-prices.js"></script>
+<script>(function(){try{var p=window.ECCO_BOILER_PRICES,e=document.getElementById("boiler-from");if(p&&e)e.textContent="£"+Math.round(p.lowest).toLocaleString("en-GB");}catch(x){}})();</script>
 </body>
 </html>
