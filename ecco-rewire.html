@@ -884,7 +884,6 @@ function calcRewirePrice(){
   return { points, base: price, ev: evAdd, smoke: smokeAdd, withExtras: price + evAdd + smokeAdd };
 }
 function fmt(n){ return '£' + n.toLocaleString('en-GB'); }
-function monthly(n){ return '£' + (n/78).toFixed(2) + '/mo*'; } // ~78 = 0% over ~78mo placeholder
 
 const JOURNEY_LAST_QSTEP = 8; // last "question" step before results
 const JOURNEY_CHARS = {
@@ -995,9 +994,8 @@ function refreshTotals(){
   const p = calcRewirePrice();
   const featTotal = p.base + addons;
   const ft = document.getElementById('feat-today');
-  const fm = document.getElementById('feat-mo');
   const fpc = document.getElementById('feat-pc');
-  if(ft){ ft.textContent = fmt(featTotal); fm.textContent = monthly(featTotal); fpc.setAttribute('data-price', fmt(featTotal)); }
+  if(ft){ ft.textContent = fmt(featTotal); fpc.setAttribute('data-price', fmt(featTotal)); }
 }
 
 function renderRewirePrices(){
@@ -1014,7 +1012,6 @@ function renderRewirePrices(){
   const rewireOnly = p.base;
   // update featured card
   const featToday = document.getElementById('feat-today');
-  const featMo = document.getElementById('feat-mo');
   const featName = document.getElementById('feat-name');
   const featPickBtn = document.getElementById('feat-pc');
   if(featToday){
