@@ -283,28 +283,11 @@ h2.qtitle,h2.q{margin-top:0}
         <div class="lbl">Grid</div>
       </div>
     </div>
-    <div class="metrics">
-      <div class="metric hero"><div class="mlbl">Lifetime saving</div><div class="mval" id="mLife">£28,400</div><div class="msub">over 25 years</div></div>
-      <div class="metric"><div class="mlbl">Monthly saving</div><div class="mval" id="mMonth">£74</div><div class="msub">on your bills</div></div>
-      <div class="metric"><div class="mlbl">Pays for itself</div><div class="mval" id="mBack">8.6 yr</div><div class="msub">then it's profit</div></div>
-    </div>
-    <div class="chart-card">
-      <div class="chart-head"><div class="chart-title">Cumulative savings vs system cost</div><div class="chart-note">25-year projection</div></div>
-      <div class="chart-wrap">
-        <svg viewBox="0 0 320 96" preserveAspectRatio="none">
-          <defs><linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f5b301" stop-opacity="0.32"/><stop offset="100%" stop-color="#f5b301" stop-opacity="0"/></linearGradient></defs>
-          <line class="grid-line" x1="0" y1="24" x2="320" y2="24"/><line class="grid-line" x1="0" y1="48" x2="320" y2="48"/><line class="grid-line" x1="0" y1="72" x2="320" y2="72"/>
-          <path class="area" id="chartArea" d=""/><path class="curve" id="chartCurve" d=""/>
-          <line class="breakeven" id="beLine" x1="0" y1="0" x2="0" y2="96"/><text class="be-lbl" id="beLbl" x="0" y="12">break-even</text>
-        </svg>
-      </div>
-      <div class="chart-x"><span>Today</span><span>Year 12</span><span>Year 25</span></div>
-    </div>
   </div>
 
   <div class="panel">
     <h2>Design your system</h2>
-    <p class="sub">Adjust your panels and battery — your savings, payback and price update instantly.</p>
+    <p class="sub">Adjust your panels and battery. Your installer will confirm the final design and send a fixed price.</p>
     <div class="field">
       <div class="field-top"><span class="field-lbl">Solar panels <span class="rec" id="panelRec">Recommended</span></span><span class="field-val"><span id="pCount">10</span> panels <small id="pKw">· 4.9kW</small></span></div>
       <input type="range" id="panels" min="4" max="20" value="10" step="1">
@@ -339,15 +322,12 @@ h2.qtitle,h2.q{margin-top:0}
   <div class="summary">
     <div class="s-lbl">Your design</div>
     <div class="s-sys" id="sumSys">10 panels · 5.3kWh battery</div>
-    <div class="s-grid">
-      <div class="s-box gold"><div class="b-l">Guide price</div><div class="b-v" id="sumPrice">£7,499</div></div>
-      <div class="s-box"><div class="b-l">Est. lifetime saving</div><div class="b-v" id="sumLife">£28,400</div></div>
-    </div>
+    <div class="s-grid"><div class="s-box gold"><div class="b-l">Your fixed price</div><div class="b-v" style="font-size:.95rem">Sent by your installer</div></div></div>
   </div>
 
   <div class="fcard">
     <h3>Confirm your usage</h3>
-    <p class="fh-sub">We've pre-filled typical figures — update them for a more accurate savings estimate.</p>
+    <p class="fh-sub">We've pre-filled typical figures. Update them so your installer can size the system for you.</p>
     <span class="chip">Pre-filled estimates</span>
     <div class="ff"><label>Annual electricity usage (kWh)</label><input type="text" id="useKwh" value="3500" inputmode="numeric"></div>
     <div class="ff">
@@ -379,7 +359,7 @@ h2.qtitle,h2.q{margin-top:0}
     <p>We're passing your design to a trusted local solar installer. They'll be in touch soon with your full proposal.</p>
     <div class="steps">
       <div class="step"><div class="step-n">1</div><div><h4>We pass on your design</h4><p>A local installer checks suitability, orientation and shading.</p></div></div>
-      <div class="step"><div class="step-n">2</div><div><h4>You get your full proposal</h4><p>Confirmed system, price and accurate savings from your installer.</p></div></div>
+      <div class="step"><div class="step-n">2</div><div><h4>You get your full proposal</h4><p>Confirmed system and fixed price from your installer.</p></div></div>
       <div class="step"><div class="step-n">3</div><div><h4>You decide</h4><p>Ecco is free to use and there's no obligation to go ahead.</p></div></div>
     </div>
   </div>
@@ -390,19 +370,14 @@ h2.qtitle,h2.q{margin-top:0}
 <!-- ===== CTA ===== -->
 <div class="cta" id="cta">
   <div class="cta-inner">
-    <div class="cta-price" id="ctaPriceBlock">
-      <div class="cta-from">Your guide price, installed</div>
-      <div class="cta-amt" id="ctaAmt">£7,499</div>
-      <div class="cta-mo" id="ctaMo" style="display:none"></div>
-    </div>
+    <div class="cta-price" id="ctaPriceBlock" style="display:none"></div>
     <button class="cta-btn" id="ctaBtn" onclick="next()">Continue →</button>
   </div>
 </div>
 
 <script src="js/ecco-leads.js"></script>
 <script>
-const CFG={panelW:0.49,baseInstall:3200,perPanel:260,batteryCost:{'0':0,'5.3':1900,'10.6':3400,'16':4600},
-  yieldPerKw:900,importRate:0.276,exportRate:0.15,selfUseNoBatt:0.35,selfUseBatt:0.72,annualUse:3500,years:25,degrade:0.006};
+const CFG={panelW:0.49};
 let state={panels:10,kwh:5.3};
 let step=1; const TOTAL=4;
 const stepNames={1:'Your roof',2:'Design your system',3:'Your proposal',4:'Sent'};
@@ -410,48 +385,9 @@ const stepNames={1:'Your roof',2:'Design your system',3:'Your proposal',4:'Sent'
 // Set by the Solar API when a roof is analysed (real production for the recommended panel count)
 let GOOGLE_YEARLY_KWH=null, GOOGLE_PANELS=null;
 
-function calc(){
-  const kw=state.panels*CFG.panelW;
-  // If Google gave us real production for its recommended panel count, scale it by the panel ratio.
-  let gen;
-  if(GOOGLE_YEARLY_KWH && GOOGLE_PANELS){
-    gen = GOOGLE_YEARLY_KWH * (state.panels / GOOGLE_PANELS);
-  } else {
-    gen = kw*CFG.yieldPerKw;
-  }
-  const selfUse=state.kwh>0?CFG.selfUseBatt:CFG.selfUseNoBatt;
-  const selfKwh=Math.min(gen*selfUse,CFG.annualUse), exportKwh=Math.max(gen-selfKwh,0);
-  const yr1=selfKwh*CFG.importRate+exportKwh*CFG.exportRate, monthly=yr1/12;
-  let life=0; for(let y=0;y<CFG.years;y++){life+=yr1*Math.pow(1-CFG.degrade,y);}
-  const cost=CFG.baseInstall+state.panels*CFG.perPanel+CFG.batteryCost[String(state.kwh)];
-  const payback=yr1>0?cost/yr1:99;
-  return {kw,gen,yr1,monthly,life,cost,payback};
-}
-function animateVal(el,to,prefix){
-  const from=parseFloat(el.dataset.v||0); el.dataset.v=to;
-  const start=performance.now(),dur=600;
-  function tick(t){const p=Math.min((t-start)/dur,1),e=1-Math.pow(1-p,3),v=from+(to-from)*e;
-    el.textContent=(prefix||'')+Math.round(v).toLocaleString('en-GB'); if(p<1)requestAnimationFrame(tick);}
-  requestAnimationFrame(tick);
-}
-function drawChart(r){
-  const W=320,H=96,yrs=CFG.years; let cum=[],run=0;
-  for(let y=0;y<=yrs;y++){if(y>0)run+=r.yr1*Math.pow(1-CFG.degrade,y-1);cum.push(run);}
-  const maxV=cum[cum.length-1]||1, x=y=>y/yrs*W, yv=v=>H-4-(v/maxV)*(H-10);
-  let d='M0,'+yv(0); cum.forEach((v,i)=>{d+=' L'+x(i).toFixed(1)+','+yv(v).toFixed(1);});
-  document.getElementById('chartCurve').setAttribute('d',d);
-  document.getElementById('chartArea').setAttribute('d',d+` L${W},${H} L0,${H} Z`);
-  const be=Math.min(r.payback,yrs),bx=x(be);
-  const bl=document.getElementById('beLine'); bl.setAttribute('x1',bx); bl.setAttribute('x2',bx);
-  const lbl=document.getElementById('beLbl'); lbl.setAttribute('x',Math.min(bx+4,W-72));
-  lbl.textContent=r.payback<yrs?('break-even ~'+r.payback.toFixed(1)+'yr'):'break-even 25yr+';
-}
+function calc(){ return {kw:state.panels*CFG.panelW}; }
 function render(){
   const r=calc();
-  animateVal(document.getElementById('mLife'),r.life,'£');
-  animateVal(document.getElementById('mMonth'),r.monthly,'£');
-  document.getElementById('mBack').textContent=r.payback<CFG.years?r.payback.toFixed(1)+' yr':'25 yr+';
-  animateVal(document.getElementById('ctaAmt'),r.cost,'£');
   
   document.getElementById('pCount').textContent=state.panels;
   document.getElementById('pKw').textContent='· '+r.kw.toFixed(1)+'kW';
@@ -461,12 +397,9 @@ function render(){
   const sysStr=state.panels+' panels'+(state.kwh>0?' · '+state.kwh+'kWh battery':' · panels only');
   document.getElementById('sysName').textContent=sysStr;
   document.getElementById('sumSys').textContent=sysStr;
-  document.getElementById('sumPrice').textContent='£'+Math.round(r.cost).toLocaleString('en-GB');
-  document.getElementById('sumLife').textContent='£'+Math.round(r.life).toLocaleString('en-GB');
   const bn=document.getElementById('battNode'),ds1=document.getElementById('ds1'),wStore=document.getElementById('wStore');
   if(state.kwh>0){bn.classList.remove('off');ds1.style.display='';wStore.classList.remove('dim');}
   else{bn.classList.add('off');ds1.style.display='none';wStore.classList.add('dim');}
-  drawChart(r);
 }
 function showStep(n){
   step=n;
@@ -498,8 +431,7 @@ async function next(){
   if(step===3){
     const ok = await EccoLeads.submit({ flow: 'Solar & battery', contact: document.getElementById('lead-details'),
       button: document.getElementById('ctaBtn'), scope: document.getElementById('s3'),
-      extra: { address: document.getElementById('addrInput').value, panels: state.panels, battery_kwh: state.kwh,
-               guide_price: document.getElementById('sumPrice').textContent, est_lifetime_saving: document.getElementById('sumLife').textContent } });
+      extra: { address: document.getElementById('addrInput').value, panels: state.panels, battery_kwh: state.kwh } });
     if(!ok) return;
   }
   if(step<TOTAL) showStep(step+1);
