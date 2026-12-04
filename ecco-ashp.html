@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Free air source heat pump quotes in the North West | Ecco</title>
-<meta name="description" content="Request a free quote for an air source heat pump and be matched with a local North West installer. Quick online questions, no obligation.">
+<meta name="description" content="Request a free quote for an air source heat pump and we'll appoint and manage a local North West contractor. Quick online questions, no obligation.">
 <link rel="canonical" href="https://ecco-quote-tool.vercel.app/ecco-ashp.html">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Ecco">
-<meta property="og:title" content="Free air source heat pump quotes in the North West | Ecco"><meta property="og:description" content="Request a free quote for an air source heat pump and be matched with a local North West installer. Quick online questions, no obligation.">
+<meta property="og:title" content="Free air source heat pump quotes in the North West | Ecco"><meta property="og:description" content="Request a free quote for an air source heat pump and we'll appoint and manage a local North West contractor. Quick online questions, no obligation.">
 <meta property="og:url" content="https://ecco-quote-tool.vercel.app/ecco-ashp.html"><meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary">
 <script defer src="/_vercel/insights/script.js"></script>
@@ -73,7 +73,7 @@ body::before { content:''; position:fixed; inset:0; background:#eef1f6; z-index:
 
 /* Postcode */
 .pc-row { display:flex; border:2px solid var(--green); border-radius:40px; overflow:hidden; background:white; margin-top:4px; }
-.pc-input { flex:1; border:none; outline:none; padding:14px 18px; font-family:'DM Sans',sans-serif; font-size:16px; color:var(--navy); background:transparent; }
+.pc-input { flex:1; min-width:0; border:none; outline:none; padding:14px 18px; font-family:'DM Sans',sans-serif; font-size:16px; color:var(--navy); background:transparent; }
 .pc-input::placeholder { color:var(--muted); }
 .pc-go { background:var(--green); color:white; border:none; padding:14px 20px; font-family:'DM Sans',sans-serif; font-size:14px; font-weight:600; cursor:pointer; white-space:nowrap; -webkit-tap-highlight-color:transparent; }
 
@@ -262,7 +262,7 @@ h2.qtitle,h2.q{margin-top:0}
 
 <header class="hdr">
   <button class="hdr-back" id="hdr-back" onclick="goBack()">
-    <svg viewBox="0 0 16 16"><path d="M10 12L6 8l4-4"/></svg>
+    <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
   </button>
   <a href="index.html" class="hdr-logo" style="text-decoration:none;">Ecco<span>.</span></a>
   <div class="hdr-info">
@@ -276,14 +276,10 @@ h2.qtitle,h2.q{margin-top:0}
 <div class="popup-overlay" id="grant-popup">
   <div class="popup">
     <div class="popup-img">
-      <svg viewBox="0 0 80 80" fill="none" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="40" cy="40" r="36" stroke="#dcfce7" stroke-width="4" fill="#dcfce7"/>
-        <path d="M24 40l10 10 22-22" stroke="#16a34a" stroke-width="3"/>
-        <circle cx="40" cy="40" r="36" fill="none" stroke="#16a34a" stroke-width="2.5"/>
-      </svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="80" height="80" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m16 9-5.5 5.5L8 12" /></svg>
     </div>
     <h3>You may be eligible for a £7,500 grant towards your heat pump</h3>
-    <p>Your installer will check your eligibility for the Boiler Upgrade Scheme and can handle the application.</p>
+    <p>We'll check your eligibility for the Boiler Upgrade Scheme with your contractor and can handle the application.</p>
     <button class="popup-btn" onclick="closeGrant()">Next</button>
   </div>
 </div>
@@ -293,14 +289,14 @@ h2.qtitle,h2.q{margin-top:0}
 <!-- S1: Owner -->
 <div class="scr on" id="s1">
 <div class="qcard">
-  <h1 class="qtitle">Are you a <span class="hl">homeowner</span> or a <span class="hl">landlord</span>?</h1>
+  <h1 class="qtitle">Who is the <span class="hl">work for</span>?</h1>
   <div class="opts" style="margin-top:20px;">
     <div class="opt" onclick="go(2)">
-      <div class="oico"><svg width="44" height="42" viewBox="0 0 44 42" fill="none" stroke="#0b1e38" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20L22 4l18 16v18a2 2 0 01-2 2H6a2 2 0 01-2-2V20z"/><path d="M14 40V26h16v14"/><rect x="18" y="12" width="8" height="7" rx=".8"/></svg></div>
+      <div class="oico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1e38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg></div>
       <div class="otext"><div class="oname">Homeowner</div></div>
     </div>
     <div class="opt" onclick="go(2)">
-      <div class="oico"><svg width="44" height="42" viewBox="0 0 44 42" fill="none" stroke="#0b1e38" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22L13 10l11 12v18H2V22z"/><path d="M13 40V30h8v10"/><path d="M24 22l11-12 7 8v22H24V22z"/><path d="M28 40V30h8v10"/></svg></div>
+      <div class="oico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1e38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /><circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg></div>
       <div class="otext"><div class="oname">Landlord</div></div>
     </div>
   </div>
@@ -313,23 +309,23 @@ h2.qtitle,h2.q{margin-top:0}
   <h2 class="qtitle">What <span class="hl">kind of property</span> is it?</h2>
   <div class="opts" style="margin-top:20px;">
     <div class="opt" onclick="go(3)">
-      <div class="oico"><svg width="44" height="40" viewBox="0 0 44 40" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20L22 4l18 16v18a1 1 0 01-1 1H5a1 1 0 01-1-1V20z"/><path d="M14 39V28h16v11"/><rect x="18" y="13" width="8" height="7" rx=".5"/></svg></div>
+      <div class="oico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1e38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg></div>
       <div class="otext"><div class="oname">Detached</div></div><div class="odiv"></div><div class="oinfo">i</div>
     </div>
     <div class="opt" onclick="go(3)">
-      <div class="oico"><svg width="44" height="40" viewBox="0 0 44 40" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22L14 8l12 14v16H2V22z"/><path d="M14 38V28h8v10"/><path d="M26 22l10-14 6 10v20H26V22z"/><path d="M30 38V28h7v10"/></svg></div>
+      <div class="oico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1e38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.681 4.24.834-.715a1.45 1.45 0 0 1 1.88 0l5.09 4.364A1.45 1.45 0 0 1 21 9v6.546a1.45 1.45 0 0 1-1 1.381" /><path d="M15.485 11.889A1.45 1.45 0 0 1 16 13v6.546A1.454 1.454 0 0 1 14.546 21H4.364a1.454 1.454 0 0 1-1.454-1.454V13a1.45 1.45 0 0 1 .515-1.111l5.09-4.364a1.45 1.45 0 0 1 1.88 0z" /><path d="M7.41 20.546v-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v4" /></svg></div>
       <div class="otext"><div class="oname">Semi-Detached</div><div class="odesc">One of a pair that share a single common wall</div></div><div class="odiv"></div><div class="oinfo">i</div>
     </div>
     <div class="opt" onclick="go(3)">
-      <div class="oico"><svg width="44" height="40" viewBox="0 0 44 40" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 24L10 12h24l8 12v16H2V24z"/><line x1="18" y1="12" x2="18" y2="40"/><line x1="28" y1="12" x2="28" y2="40"/><rect x="5" y="26" width="8" height="14" rx=".5"/><rect x="20" y="26" width="6" height="14" rx=".5"/><rect x="31" y="26" width="8" height="14" rx=".5"/></svg></div>
+      <div class="oico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1e38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10h.01" /><path d="M12 14h.01" /><path d="M12 6h.01" /><path d="M16 10h.01" /><path d="M16 14h.01" /><path d="M16 6h.01" /><path d="M8 10h.01" /><path d="M8 14h.01" /><path d="M8 6h.01" /><path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3" /><rect x="4" y="2" width="16" height="20" rx="2" /></svg></div>
       <div class="otext"><div class="oname">Terraced</div></div><div class="odiv"></div><div class="oinfo">i</div>
     </div>
     <div class="opt" onclick="go(3)">
-      <div class="oico"><svg width="44" height="40" viewBox="0 0 44 40" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="36" height="38" rx="2"/><line x1="4" y1="14" x2="40" y2="14"/><line x1="4" y1="26" x2="40" y2="26"/><rect x="10" y="5" width="8" height="7" rx=".5"/><rect x="26" y="5" width="8" height="7" rx=".5"/><rect x="18" y="30" width="8" height="10" rx=".5"/></svg></div>
+      <div class="oico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1e38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 12h4" /><path d="M10 8h4" /><path d="M14 21v-3a2 2 0 0 0-4 0v3" /><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" /><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></svg></div>
       <div class="otext"><div class="oname">Flat / apartment</div></div><div class="odiv"></div><div class="oinfo">i</div>
     </div>
     <div class="opt" onclick="go(3)">
-      <div class="oico"><svg width="44" height="40" viewBox="0 0 44 40" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 24L22 8l20 16v12a2 2 0 01-2 2H4a2 2 0 01-2-2V24z"/><rect x="8" y="26" width="10" height="12" rx=".5"/><rect x="26" y="26" width="10" height="12" rx=".5"/></svg></div>
+      <div class="oico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1e38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11" /><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z" /><path d="M6 13h12" /><path d="M6 17h12" /></svg></div>
       <div class="otext"><div class="oname">Bungalow</div></div><div class="odiv"></div><div class="oinfo">i</div>
     </div>
   </div>
@@ -356,23 +352,23 @@ h2.qtitle,h2.q{margin-top:0}
   <h2 class="qtitle">What <span class="hl">heats your home</span> at the moment?</h2>
   <div class="opts" style="margin-top:20px;">
     <div class="opt" onclick="go(5)">
-      <div class="oico"><svg width="38" height="46" viewBox="0 0 38 46" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="28" height="36" rx="3"/><rect x="5" y="3" width="28" height="10" rx="3"/><circle cx="19" cy="28" r="7"/><circle cx="19" cy="28" r="3"/><line x1="12" y1="39" x2="12" y2="44"/><line x1="19" y1="39" x2="19" y2="44"/><line x1="26" y1="39" x2="26" y2="44"/></svg></div>
+      <div class="oico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1e38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></svg></div>
       <div class="otext"><div class="oname">Gas boiler</div><div class="odesc">Combi, system or regular</div></div>
     </div>
     <div class="opt" onclick="go(5)">
-      <div class="oico"><svg width="38" height="46" viewBox="0 0 38 46" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="28" height="36" rx="3"/><circle cx="19" cy="28" r="7"/><circle cx="19" cy="28" r="3"/><line x1="12" y1="39" x2="12" y2="44"/><line x1="26" y1="39" x2="26" y2="44"/></svg></div>
+      <div class="oico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1e38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7" /></svg></div>
       <div class="otext"><div class="oname">Oil boiler</div></div>
     </div>
     <div class="opt" onclick="go(5)">
-      <div class="oico"><svg width="38" height="46" viewBox="0 0 38 46" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="28" height="36" rx="3"/><rect x="5" y="3" width="28" height="10" rx="3"/><path d="M19 22c0 0-4 5-4 9a4 4 0 008 0c0-4-4-9-4-9z"/></svg></div>
+      <div class="oico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1e38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3" /><path d="M3 5v14a9 3 0 0 0 18 0V5" /></svg></div>
       <div class="otext"><div class="oname">LPG boiler</div><div class="odesc">Liquid petroleum gas</div></div>
     </div>
     <div class="opt" onclick="go(5)">
-      <div class="oico"><svg width="38" height="46" viewBox="0 0 38 46" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="28" height="30" rx="2"/><line x1="13" y1="8" x2="13" y2="38"/><line x1="25" y1="8" x2="25" y2="38"/><line x1="5" y1="20" x2="33" y2="20"/><line x1="5" y1="28" x2="33" y2="28"/><line x1="9" y1="38" x2="9" y2="44"/><line x1="29" y1="38" x2="29" y2="44"/></svg></div>
+      <div class="oico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1e38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /></svg></div>
       <div class="otext"><div class="oname">Electric heating</div><div class="odesc">Storage heaters or electric radiators</div></div>
     </div>
     <div class="opt" onclick="go(5)">
-      <div class="oico"><svg width="38" height="46" viewBox="0 0 38 46" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22L19 8l15 14v18a2 2 0 01-2 2H6a2 2 0 01-2-2V22z"/><path d="M13 42V30h12v12"/><rect x="16" y="16" width="6" height="6" rx=".5"/></svg></div>
+      <div class="oico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1e38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M4.929 4.929 19.07 19.071" /></svg></div>
       <div class="otext"><div class="oname">No central heating</div></div>
     </div>
   </div>
@@ -383,14 +379,14 @@ h2.qtitle,h2.q{margin-top:0}
 <div class="scr" id="s5">
 <div class="qcard">
   <h2 class="qtitle">How does the heat <span class="hl">reach your rooms</span>?</h2>
-  <div class="qhelper"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="7"/><path d="M8 7v4M8 5v.5"/></svg>What are heat emitters?</div>
+  <div class="qhelper"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg>What are heat emitters?</div>
   <div class="opts">
     <div class="opt" onclick="go(6)">
-      <div class="oico"><svg width="44" height="36" viewBox="0 0 44 36" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round"><rect x="2" y="4" width="40" height="24" rx="2"/><line x1="12" y1="4" x2="12" y2="28"/><line x1="22" y1="4" x2="22" y2="28"/><line x1="32" y1="4" x2="32" y2="28"/><line x1="7" y1="28" x2="7" y2="34"/><line x1="37" y1="28" x2="37" y2="34"/></svg></div>
+      <div class="oico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1e38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" /><path d="M7.5 3v18" /><path d="M12 3v18" /><path d="M16.5 3v18" /></svg></div>
       <div class="otext"><div class="oname">Standard radiators</div><div class="odesc">May need larger radiators for best efficiency</div></div>
     </div>
     <div class="opt" onclick="go(6)">
-      <div class="oico"><svg width="44" height="36" viewBox="0 0 44 36" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round"><rect x="2" y="28" width="40" height="6" rx="1"/><path d="M9 28c0-10 4-14 6-20M19 28c0-10 4-14 6-20M29 28c0-10 4-14 6-20"/></svg></div>
+      <div class="oico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1e38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v2" /><path d="M12 8a4 4 0 0 0-1.645 7.647" /><path d="M2 12h2" /><path d="M20 14.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z" /><path d="m4.93 4.93 1.41 1.41" /><path d="m6.34 17.66-1.41 1.41" /></svg></div>
       <div class="otext"><div class="oname">Underfloor heating</div><div class="odesc">Ideal — works perfectly with heat pumps</div></div>
     </div>
     <div class="opt" onclick="go(6)"><div class="otext"><div class="oname">Mix of both</div></div></div>
@@ -418,18 +414,18 @@ h2.qtitle,h2.q{margin-top:0}
 <div class="scr" id="s7">
 <div class="qcard">
   <h2 class="qtitle">How <span class="hl">well insulated</span> is it?</h2>
-  <p class="qsub note">This helps your installer size the system correctly.</p>
+  <p class="qsub note">This helps us size the system correctly.</p>
   <div class="opts">
     <div class="opt" onclick="go(8)">
-      <div class="oico"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0b1e38" stroke-width="1.4" stroke-linecap="round"><rect x="6" y="10" width="28" height="24" rx="2"/><path d="M6 18h28M6 26h28"/><path d="M14 10v4M20 10v4M26 10v4"/></svg></div>
+      <div class="oico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1e38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg></div>
       <div class="otext"><div class="oname">Well insulated</div><div class="odesc">Double glazing, loft and wall insulation fitted</div></div>
     </div>
     <div class="opt" onclick="go(8)">
-      <div class="oico"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0b1e38" stroke-width="1.4" stroke-linecap="round"><rect x="6" y="10" width="28" height="24" rx="2"/><path d="M6 22h28"/><path d="M14 10v4M26 10v4"/></svg></div>
+      <div class="oico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1e38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="M12 22V2" /></svg></div>
       <div class="otext"><div class="oname">Partially insulated</div><div class="odesc">Some insulation — could be improved</div></div>
     </div>
     <div class="opt" onclick="go(8)">
-      <div class="oico"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0b1e38" stroke-width="1.4" stroke-linecap="round"><rect x="6" y="10" width="28" height="24" rx="2"/></svg></div>
+      <div class="oico"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1e38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="M12 8v4" /><path d="M12 16h.01" /></svg></div>
       <div class="otext"><div class="oname">Poorly insulated</div><div class="odesc">Single glazing, little or no wall insulation</div></div>
     </div>
     <div class="opt" onclick="go(8)"><div class="otext"><div class="oname">I'm not sure</div></div></div>
@@ -456,7 +452,7 @@ h2.qtitle,h2.q{margin-top:0}
 <div class="scr" id="s9">
 <div class="qcard">
   <h2 class="qtitle">Finally, please enter the <span class="hl">postcode</span> of the property where we will be installing your new heat pump</h2>
-  <p class="qsub">We use this to check a local installer covers your area.</p>
+  <p class="qsub">We use this to check we cover your area. We currently work in the North West of England only.</p>
   <div class="pc-row">
     <input class="pc-input" type="text" placeholder="Enter postcode" autocomplete="postal-code" id="pc-val">
     <button class="pc-go" onclick="showGrant()">Show results</button>
@@ -468,10 +464,10 @@ h2.qtitle,h2.q{margin-top:0}
 <div class="scr" id="s10">
 <div class="results-page">
 
-  <div class="grant-bar">Your installer checks whether you're eligible for the £7,500 Boiler Upgrade Scheme grant</div>
+  <div class="grant-bar">We check whether you're eligible for the £7,500 Boiler Upgrade Scheme grant</div>
 
   <div class="filter-bar">
-    <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="7"/><path d="M8 7v4M8 5v.5"/></svg>
+    <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg>
     <span class="filter-txt">3-bed semi-detached · Radiators · Partially insulated</span>
     <span class="filter-edit">Edit</span>
   </div>
@@ -525,41 +521,41 @@ h2.qtitle,h2.q{margin-top:0}
       </div>
 
       <div class="spec-table">
-        <div class="spec-row"><span class="spec-label">Warranty</span><span class="spec-value">5 years<svg class="spec-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><path d="M5.5 8.5l2 2 3-4"/></svg></span></div>
-        <div class="spec-row"><span class="spec-label">Heating output</span><span class="spec-value">8 kW<svg class="spec-icon" viewBox="0 0 16 16"><rect x="2" y="2" width="12" height="12" rx="1"/></svg></span></div>
-        <div class="spec-row"><span class="spec-label">Efficiency rating</span><span class="spec-value">A++<svg class="spec-icon" viewBox="0 0 16 16"><path d="M4 8h8"/></svg></span></div>
-        <div class="spec-row"><span class="spec-label">Solar PV compatible</span><span class="spec-value">Yes<svg class="spec-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="3"/><path d="M8 2v1M8 13v1M2 8h1M13 8h1"/></svg></span></div>
-        <div class="spec-row"><span class="spec-label">Underfloor heating</span><span class="spec-value">Yes<svg class="spec-icon" viewBox="0 0 16 16"><path d="M2 12h12M4 12c0-5 2-7 3-9"/></svg></span></div>
-        <div class="spec-row"><span class="spec-label">Cylinder included</span><span class="spec-value">210L pre-plumbed<svg class="spec-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><path d="M5.5 8.5l2 2 3-4"/></svg></span></div>
+        <div class="spec-row"><span class="spec-label">Warranty</span><span class="spec-value">5 years<svg class="spec-icon" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m16 9-5.5 5.5L8 12" /></svg></span></div>
+        <div class="spec-row"><span class="spec-label">Heating output</span><span class="spec-value">8 kW<svg class="spec-icon" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></svg></span></div>
+        <div class="spec-row"><span class="spec-label">Efficiency rating</span><span class="spec-value">A++<svg class="spec-icon" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20" /><path d="M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13" /></svg></span></div>
+        <div class="spec-row"><span class="spec-label">Solar PV compatible</span><span class="spec-value">Yes<svg class="spec-icon" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" /></svg></span></div>
+        <div class="spec-row"><span class="spec-label">Underfloor heating</span><span class="spec-value">Yes<svg class="spec-icon" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v2" /><path d="M12 8a4 4 0 0 0-1.645 7.647" /><path d="M2 12h2" /><path d="M20 14.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z" /><path d="m4.93 4.93 1.41 1.41" /><path d="m6.34 17.66-1.41 1.41" /></svg></span></div>
+        <div class="spec-row"><span class="spec-label">Cylinder included</span><span class="spec-value">210L pre-plumbed<svg class="spec-icon" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m16 9-5.5 5.5L8 12" /></svg></span></div>
       </div>
 
       <div class="included-section">
         <div class="included-title">In the price</div>
-        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5"/></svg></div><span class="inc-name">210L pre-plumbed hot water cylinder</span></div><svg class="inc-chevron" viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></svg></div>
-        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5"/></svg></div><span class="inc-name">4× anti-vibration feet</span></div><svg class="inc-chevron" viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></svg></div>
-        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5"/></svg></div><span class="inc-name">Anti-freeze valves</span></div><svg class="inc-chevron" viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></svg></div>
-        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5"/></svg></div><span class="inc-name">Magnetic system filter</span></div><svg class="inc-chevron" viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></svg></div>
-        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5"/></svg></div><span class="inc-name">Smart thermostat controls</span></div><svg class="inc-chevron" viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></svg></div>
-        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5"/></svg></div><span class="inc-name">System flush and commissioning</span></div><svg class="inc-chevron" viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></svg></div>
-        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5"/></svg></div><span class="inc-name">Heat pump mains board</span></div><svg class="inc-chevron" viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></svg></div>
-        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5"/></svg></div><span class="inc-name">Flexible pipework connections</span></div><svg class="inc-chevron" viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></svg></div>
+        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></div><span class="inc-name">210L pre-plumbed hot water cylinder</span></div><svg class="inc-chevron" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></div>
+        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></div><span class="inc-name">4× anti-vibration feet</span></div><svg class="inc-chevron" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></div>
+        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></div><span class="inc-name">Anti-freeze valves</span></div><svg class="inc-chevron" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></div>
+        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></div><span class="inc-name">Magnetic system filter</span></div><svg class="inc-chevron" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></div>
+        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></div><span class="inc-name">Smart thermostat controls</span></div><svg class="inc-chevron" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></div>
+        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></div><span class="inc-name">System flush and commissioning</span></div><svg class="inc-chevron" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></div>
+        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></div><span class="inc-name">Heat pump mains board</span></div><svg class="inc-chevron" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></div>
+        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></div><span class="inc-name">Flexible pipework connections</span></div><svg class="inc-chevron" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></div>
       </div>
 
       <div class="included-section">
         <div class="included-title">Also covered</div>
-        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5"/></svg></div><span class="inc-name">BUS grant paperwork</span></div><svg class="inc-chevron" viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></svg></div>
-        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5"/></svg></div><span class="inc-name">DNO notice and permission</span></div><svg class="inc-chevron" viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></svg></div>
-        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5"/></svg></div><span class="inc-name">Electrical work</span></div><svg class="inc-chevron" viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></svg></div>
-        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5"/></svg></div><span class="inc-name">MCS certification</span></div><svg class="inc-chevron" viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></svg></div>
-        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5"/></svg></div><span class="inc-name">Pipework installation and alterations</span></div><svg class="inc-chevron" viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></svg></div>
-        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5"/></svg></div><span class="inc-name">Product warranty registration and installation pack</span></div></div>
+        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></div><span class="inc-name">BUS grant paperwork</span></div><svg class="inc-chevron" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></div>
+        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></div><span class="inc-name">DNO notice and permission</span></div><svg class="inc-chevron" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></div>
+        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></div><span class="inc-name">Electrical work</span></div><svg class="inc-chevron" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></div>
+        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></div><span class="inc-name">MCS certification</span></div><svg class="inc-chevron" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></div>
+        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></div><span class="inc-name">Pipework installation and alterations</span></div><svg class="inc-chevron" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></div>
+        <div class="inc-item"><div class="inc-left"><div class="inc-check"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></div><span class="inc-name">Warranty registration and an installation pack</span></div></div>
       </div>
     </div>
 
     <div class="price-section">
       <div class="price-lbl">Price:</div>
       <div class="price-boxes">
-        <div class="pbox"><div class="pbox-lbl">Your fixed price</div><div class="pbox-val" style="font-size:1rem">Sent by your installer after a survey</div></div>
+        <div class="pbox"><div class="pbox-lbl">Your fixed price</div><div class="pbox-val" style="font-size:1rem">Sent after your survey</div></div>
       </div>
       <button class="choose-btn" onclick="pick('Daikin Altherma 8kW + 210L Cylinder','','')">Request this one →</button>
     </div>
@@ -601,18 +597,18 @@ h2.qtitle,h2.q{margin-top:0}
         <a>See what's included ›</a>
       </div>
       <div class="spec-table">
-        <div class="spec-row"><span class="spec-label">Warranty</span><span class="spec-value">7 years<svg class="spec-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><path d="M5.5 8.5l2 2 3-4"/></svg></span></div>
-        <div class="spec-row"><span class="spec-label">Heating output</span><span class="spec-value">7 kW<svg class="spec-icon" viewBox="0 0 16 16"><rect x="2" y="2" width="12" height="12" rx="1"/></svg></span></div>
-        <div class="spec-row"><span class="spec-label">Efficiency rating</span><span class="spec-value">A+++<svg class="spec-icon" viewBox="0 0 16 16"><path d="M4 8h8"/></svg></span></div>
-        <div class="spec-row"><span class="spec-label">Solar PV compatible</span><span class="spec-value">Yes<svg class="spec-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="3"/><path d="M8 2v1M8 13v1M2 8h1M13 8h1"/></svg></span></div>
-        <div class="spec-row"><span class="spec-label">Underfloor heating</span><span class="spec-value">Yes<svg class="spec-icon" viewBox="0 0 16 16"><path d="M2 12h12M4 12c0-5 2-7 3-9"/></svg></span></div>
-        <div class="spec-row"><span class="spec-label">Cylinder included</span><span class="spec-value">210L pre-plumbed<svg class="spec-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><path d="M5.5 8.5l2 2 3-4"/></svg></span></div>
+        <div class="spec-row"><span class="spec-label">Warranty</span><span class="spec-value">7 years<svg class="spec-icon" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m16 9-5.5 5.5L8 12" /></svg></span></div>
+        <div class="spec-row"><span class="spec-label">Heating output</span><span class="spec-value">7 kW<svg class="spec-icon" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></svg></span></div>
+        <div class="spec-row"><span class="spec-label">Efficiency rating</span><span class="spec-value">A+++<svg class="spec-icon" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20" /><path d="M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13" /></svg></span></div>
+        <div class="spec-row"><span class="spec-label">Solar PV compatible</span><span class="spec-value">Yes<svg class="spec-icon" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" /></svg></span></div>
+        <div class="spec-row"><span class="spec-label">Underfloor heating</span><span class="spec-value">Yes<svg class="spec-icon" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v2" /><path d="M12 8a4 4 0 0 0-1.645 7.647" /><path d="M2 12h2" /><path d="M20 14.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z" /><path d="m4.93 4.93 1.41 1.41" /><path d="m6.34 17.66-1.41 1.41" /></svg></span></div>
+        <div class="spec-row"><span class="spec-label">Cylinder included</span><span class="spec-value">210L pre-plumbed<svg class="spec-icon" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m16 9-5.5 5.5L8 12" /></svg></span></div>
       </div>
     </div>
     <div class="price-section">
       <div class="price-lbl">Price:</div>
       <div class="price-boxes">
-        <div class="pbox"><div class="pbox-lbl">Your fixed price</div><div class="pbox-val" style="font-size:1rem">Sent by your installer after a survey</div></div>
+        <div class="pbox"><div class="pbox-lbl">Your fixed price</div><div class="pbox-val" style="font-size:1rem">Sent after your survey</div></div>
       </div>
       <button class="choose-btn" onclick="pick('Vaillant aroTHERM Plus 7kW + 210L Cylinder','','')">Request this one →</button>
     </div>
@@ -631,31 +627,31 @@ h2.qtitle,h2.q{margin-top:0}
   <div class="faq-section">
     <div class="faq-title">Heat pump questions, answered</div>
     <div class="faq-item" onclick="toggleFaq(this)">
-      <div class="faq-q"><span>Will I be able to put one in without planning permission?</span><svg viewBox="0 0 16 16"><path d="M8 4v8M4 8h8"/></svg></div>
-      <div class="faq-a">Often yes. Many air source heat pumps fall under permitted development in England, but there are limits on where the outdoor unit can go and how much noise it can make at your neighbours' boundary. Your installer will check this against your property before anything is booked.</div>
+      <div class="faq-q"><span>Will I be able to put one in without planning permission?</span><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="M12 5v14" /></svg></div>
+      <div class="faq-a">Often yes. Many air source heat pumps fall under permitted development in England, but there are limits on where the outdoor unit can go and how much noise it can make at your neighbours' boundary. Your contractor will check this against your property before anything is booked.</div>
     </div>
     <div class="faq-item" onclick="toggleFaq(this)">
-      <div class="faq-q"><span>Is it going to be noisy?</span><svg viewBox="0 0 16 16"><path d="M8 4v8M4 8h8"/></svg></div>
-      <div class="faq-a">Modern outdoor units are about as loud as a fridge-freezer when you stand a few metres away. Where the unit goes matters, so your installer will suggest a spot as part of the heat loss survey.</div>
+      <div class="faq-q"><span>Is it going to be noisy?</span><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="M12 5v14" /></svg></div>
+      <div class="faq-a">Modern outdoor units are about as loud as a fridge-freezer when you stand a few metres away. Where the unit goes matters, so your contractor will suggest a spot as part of the heat loss survey.</div>
     </div>
     <div class="faq-item" onclick="toggleFaq(this)">
-      <div class="faq-q"><span>Will my radiators still work?</span><svg viewBox="0 0 16 16"><path d="M8 4v8M4 8h8"/></svg></div>
+      <div class="faq-q"><span>Will my radiators still work?</span><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="M12 5v14" /></svg></div>
       <div class="faq-a">Usually, yes. A heat pump runs the water cooler than a boiler, so some rooms may need larger radiators to stay comfortable. The survey picks up which ones, and underfloor heating suits heat pumps very well.</div>
     </div>
     <div class="faq-item" onclick="toggleFaq(this)">
-      <div class="faq-q"><span>What is the Boiler Upgrade Scheme, and will I get it?</span><svg viewBox="0 0 16 16"><path d="M8 4v8M4 8h8"/></svg></div>
-      <div class="faq-a">It's a government grant of £7,500 towards an air source heat pump for eligible homes in England and Wales. Your installer checks whether you qualify and, if you do, applies for it and takes it off your bill. Nothing is guaranteed until they've confirmed it.</div>
+      <div class="faq-q"><span>What is the Boiler Upgrade Scheme, and will I get it?</span><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="M12 5v14" /></svg></div>
+      <div class="faq-a">It's a government grant of £7,500 towards an air source heat pump for eligible homes in England and Wales. We check whether you qualify and, if you do, apply for it with your contractor and take it off your bill. Nothing is guaranteed until they've confirmed it.</div>
     </div>
     <div class="faq-item" onclick="toggleFaq(this)">
-      <div class="faq-q"><span>What happens after I send my request?</span><svg viewBox="0 0 16 16"><path d="M8 4v8M4 8h8"/></svg></div>
-      <div class="faq-a">A local MCS-certified installer contacts you, arranges a heat loss survey and then confirms the final price in writing. You only go ahead if you're happy with it.</div>
+      <div class="faq-q"><span>What happens after I send my request?</span><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="M12 5v14" /></svg></div>
+      <div class="faq-a">We contact you, arrange a heat loss survey with a local MCS-certified contractor and then confirm the final price in writing. You only go ahead if you're happy with it.</div>
     </div>
   </div>
 
   <!-- Aftercare -->
   <div class="aftercare-section">
     <div class="aftercare-title">Aftercare</div>
-    <div class="aftercare-text">Your installer will explain their guarantee and aftercare, and should provide your documents, including your MCS certificate and building control notification.</div>
+    <div class="aftercare-text">Your contractor will explain their guarantee and aftercare, and should provide your documents, including your MCS certificate and building control notification.</div>
   </div>
 
 </div>
@@ -677,28 +673,28 @@ h2.qtitle,h2.q{margin-top:0}
 <!-- S12: Success -->
 <div class="scr" id="s12">
   <div class="success-card">
-    <div class="suc-icon"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17"/><path d="M13 20l5 5 9-10"/></svg></div>
+    <div class="suc-icon"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m16 9-5.5 5.5L8 12" /></svg></div>
     <h2>Thanks! We've got your request.</h2>
-    <p>A local MCS-certified installer will be in touch soon to arrange a heat loss survey and check whether you're eligible for the £7,500 Boiler Upgrade Scheme grant.</p>
+    <p>We'll be in touch soon to arrange a heat loss survey with a local MCS-certified contractor, and to check whether you're eligible for the £7,500 Boiler Upgrade Scheme grant.</p>
     <div class="suc-table">
       <div class="suc-row"><span class="suc-l">Product</span><span class="suc-v" id="conf-p">—</span></div>
-      <div class="suc-row"><span class="suc-l">Price</span><span class="suc-v" id="conf-price">Sent by your installer after a survey</span></div>
-      <div class="suc-row"><span class="suc-l">BUS grant</span><span class="suc-v">£7,500 if eligible — your installer applies</span></div>
+      <div class="suc-row"><span class="suc-l">Price</span><span class="suc-v" id="conf-price">Sent after your survey</span></div>
+      <div class="suc-row"><span class="suc-l">BUS grant</span><span class="suc-v">£7,500 if eligible — we handle the application</span></div>
       <div class="suc-row"><span class="suc-l">Cylinder</span><span class="suc-v">210L included in package</span></div>
       <div class="suc-row"><span class="suc-l">MCS certificate</span><span class="suc-v">Issued on installation day</span></div>
     </div>
   </div>
   <div class="eng">
-    <div class="eng-title"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8"/><path d="M7 10l2 2 4-4"/></svg>What happens next</div>
+    <div class="eng-title"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m16 9-5.5 5.5L8 12" /></svg>What happens next</div>
     <div class="eng-steps">
-      <div class="estep"><div class="estep-dot">✓</div><div><h4>We pass on your request</h4><p>We match you with a trusted local installer and share your answers so they can quote.</p></div></div>
-      <div class="estep"><div class="estep-dot">✓</div><div><h4>Your installer gets in touch</h4><p>They'll check the details with you and confirm your final price. No surprises.</p></div></div>
+      <div class="estep"><div class="estep-dot">✓</div><div><h4>We take your request on</h4><p>We appoint a vetted local contractor and share your answers so they can survey and quote.</p></div></div>
+      <div class="estep"><div class="estep-dot">✓</div><div><h4>We get in touch</h4><p>We'll check the details with you and confirm your final price after the survey. No surprises.</p></div></div>
       <div class="estep"><div class="estep-dot">✓</div><div><h4>You decide</h4><p>Ecco is free to use and there's no obligation to go ahead.</p></div></div>
     </div>
   </div>
 </div>
 
-<p class="privacy-link" style="text-align:center;font-size:12px;margin:24px 0 120px;"><a href="privacy.html" style="color:var(--muted);">Privacy notice</a></p>
+<p class="privacy-link" style="text-align:center;font-size:12px;margin:24px 0 120px;"><a href="terms.html" style="color:var(--muted);">Terms of Use</a> &middot; <a href="complaints.html" style="color:var(--muted);">Complaints</a> &middot; <a href="privacy.html" style="color:var(--muted);">Privacy notice</a></p>
 
 <!-- JOURNEY SCENE -->
 <div class="journey" id="journey">
@@ -721,7 +717,7 @@ h2.qtitle,h2.q{margin-top:0}
 <div class="bottom-bar" id="bottom-bar" style="display:none;">
   <div class="bottom-bar-inner">
     <div class="bottom-price">
-      <span class="bottom-price-val" id="bar-price" style="font-size:.95rem">Price confirmed by your installer</span>
+      <span class="bottom-price-val" id="bar-price" style="font-size:.95rem">Price confirmed after your survey</span>
     </div>
     <button class="bottom-choose" onclick="go(11)">Request this one →</button>
   </div>
@@ -752,14 +748,14 @@ const JOURNEY_CHARS = {
 };
 const JOURNEY_TIPS = [
   { char:'rico',  text:"<b>Rico</b> is reviewing your answers to find the best options." },
-  { char:'rico',  text:"<b>Rico:</b> \"The more I know about your home, the better the match with your installer.\"" },
+  { char:'rico',  text:"<b>Rico:</b> \"The more I know about your home, the better the match with your contractor.\"" },
   { char:'rico',  text:"<b>Rico</b> is comparing boiler sizes that suit your household." },
   { char:'atlas', text:"<b>Atlas</b> is checking everything meets UK safety standards." },
-  { char:'atlas', text:"<b>Atlas:</b> \"We only pass your request to properly registered installers.\"" },
+  { char:'atlas', text:"<b>Atlas:</b> \"We only appoint properly registered contractors.\"" },
   { char:'atlas', text:"<b>Atlas</b> is confirming your installation will be fully compliant." },
-  { char:'dash',  text:"<b>Dash</b> is checking which local installers cover your postcode." },
+  { char:'dash',  text:"<b>Dash</b> is checking which local contractors cover your postcode." },
   { char:'dash',  text:"<b>Dash:</b> \"Almost there — your request is nearly ready.\"" },
-  { char:'dash',  text:"<b>Dash</b> is looking for an MCS installer near you." }
+  { char:'dash',  text:"<b>Dash</b> is looking for an MCS contractor near you." }
 ];
 
 function updateJourney(n) {
