@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Free boiler replacement quotes in the North West | Ecco</title>
-<meta name="description" content="Answer a few quick questions for a free guide price on a new boiler, then we match you with a local North West installer. No obligation.">
+<meta name="description" content="Answer a few quick questions for a free price on a new boiler, then we match you with a local North West installer. No obligation.">
 <link rel="canonical" href="https://ecco-quote-tool.vercel.app/ecco-quote.html">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Ecco">
-<meta property="og:title" content="Free boiler replacement quotes in the North West | Ecco"><meta property="og:description" content="Answer a few quick questions for a free guide price on a new boiler, then we match you with a local North West installer. No obligation.">
+<meta property="og:title" content="Free boiler replacement quotes in the North West | Ecco"><meta property="og:description" content="Answer a few quick questions for a free price on a new boiler, then we match you with a local North West installer. No obligation.">
 <meta property="og:url" content="https://ecco-quote-tool.vercel.app/ecco-quote.html"><meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary">
 <script defer src="/_vercel/insights/script.js"></script>
@@ -896,20 +896,46 @@ h2.qtitle,h2.q{margin-top:0}
 </div>
 </div>
 
-<!-- ══ S13: Postcode ══ -->
-<div class="scr" id="s13">
+<!-- ══ S13: Boiler moving ══ -->
+<div class="scr" data-key="move" id="s13">
+<div class="qcard">
+  <h2 class="qtitle">Is the boiler <span class="hl">moving</span>?</h2>
+  <p class="qsub note">Moving it means new pipework, so it changes your price. Your installer checks this at the survey.</p>
+  <div class="opts">
+    <div class="opt" data-v="same" onclick="go(14)">
+      <div class="oico"><svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="8" width="24" height="28" rx="2"/><circle cx="22" cy="24" r="6"/><path d="M6 40h32"/></svg></div>
+      <div class="otext"><div class="oname">Same position</div><div class="odesc" id="mv-same"></div></div>
+    </div>
+    <div class="opt" data-v="newpos" onclick="go(14)">
+      <div class="oico"><svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="14" height="20" rx="2" stroke-dasharray="3 3"/><rect x="26" y="10" width="14" height="20" rx="2"/><path d="M19 20h5m-2-3l3 3-3 3"/><path d="M4 38h36"/></svg></div>
+      <div class="otext"><div class="oname">Same room, new position</div><div class="odesc" id="mv-newpos"></div></div>
+    </div>
+    <div class="opt" data-v="room" onclick="go(14)">
+      <div class="oico"><svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="12" width="15" height="24" rx="1"/><rect x="26" y="12" width="15" height="24" rx="1"/><path d="M18 24h8m-3-3l3 3-3 3"/></svg></div>
+      <div class="otext"><div class="oname">A different room</div><div class="odesc" id="mv-room"></div></div>
+    </div>
+    <div class="opt" data-v="loft" onclick="go(14)">
+      <div class="oico"><svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#0b1e38" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22L22 6l18 16"/><path d="M8 20v18h28V20"/><rect x="17" y="20" width="10" height="10" rx="1"/></svg></div>
+      <div class="otext"><div class="oname">Into the loft</div><div class="odesc" id="mv-loft"></div></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ══ S14: Postcode ══ -->
+<div class="scr" id="s14">
 <div class="qcard">
   <h2 class="qtitle">Which <span class="hl">postcode</span> is the work for?</h2>
   <p class="qsub">We use this to check a local installer covers your area. No obligation.</p>
   <div class="pc-row">
     <input class="pc-input" type="text" placeholder="Enter postcode" autocomplete="postal-code">
-    <button class="pc-go" onclick="go(14)">Show results</button>
+    <button class="pc-go" onclick="go(15)">Show results</button>
   </div>
 </div>
 </div>
 
-<!-- ══ S14: Product results ══ -->
-<div class="scr" id="s14">
+<!-- ══ S15: Product results ══ -->
+<div class="scr" id="s15">
 
   <div class="filter-bar">
     <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="7"/><path d="M8 7v4M8 5v.5"/></svg>
@@ -955,8 +981,8 @@ h2.qtitle,h2.q{margin-top:0}
 
 </div>
 
-<!-- ══ S15: Details ══ -->
-<div class="scr" id="s15">
+<!-- ══ S16: Details ══ -->
+<div class="scr" id="s16">
   <div class="fcard" id="lead-details">
     <h3>Your details</h3>
     <div class="ff-2">
@@ -969,8 +995,8 @@ h2.qtitle,h2.q{margin-top:0}
   </div>
 </div>
 
-<!-- ══ S16: Success ══ -->
-<div class="scr" id="s16">
+<!-- ══ S17: Success ══ -->
+<div class="scr" id="s17">
   <div class="success-card">
     <div class="suc-icon">
       <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17"/><path d="M13 20l5 5 9-10"/></svg>
@@ -979,7 +1005,7 @@ h2.qtitle,h2.q{margin-top:0}
     <p>A local installer will be in touch soon to talk it through and confirm your price.</p>
     <div class="suc-table">
       <div class="suc-row"><span class="suc-l">Product</span><span class="suc-v" id="conf-p">—</span></div>
-      <div class="suc-row"><span class="suc-l">Guide price</span><span class="suc-v" id="conf-price">—</span></div>
+      <div class="suc-row"><span class="suc-l">Your price</span><span class="suc-v" id="conf-price">—</span></div>
       <div class="suc-row"><span class="suc-l">Warranty</span><span class="suc-v">Manufacturer warranty, confirmed by your installer</span></div>
     </div>
   </div>
@@ -1001,7 +1027,7 @@ h2.qtitle,h2.q{margin-top:0}
 
 <!-- JOURNEY SCENE -->
 <div class="journey" id="journey">
-  <div class="journey-pct" id="journey-pct">On the way to your guide price</div>
+  <div class="journey-pct" id="journey-pct">On the way to your price</div>
   <div class="journey-road">
     <div class="journey-van-wrap" id="journey-van-wrap">
       <img class="journey-van" src="/img/cd3d696873.webp" alt="Ecco van">
@@ -1018,7 +1044,7 @@ h2.qtitle,h2.q{margin-top:0}
 <!-- Bottom CTA (only on details screen) -->
 <div class="cta" id="cta">
   <div class="cta-lhs">
-    <span class="cta-from">Your guide price</span>
+    <span class="cta-from">Your price</span>
     <span class="cta-amount" id="cta-amt"></span>
   </div>
   <button class="cta-btn" onclick="sendLead(this)">Send my request</button>
@@ -1028,7 +1054,7 @@ h2.qtitle,h2.q{margin-top:0}
 <script src="js/boiler-prices.js"></script>
 <script>
 let step = 1;
-const TOTAL = 15;
+const TOTAL = 16;
 let chosenProduct = '';
 let chosenPrice = '';
 
@@ -1039,11 +1065,12 @@ const meta = {
   7:  ['1 of 4','Your home'],   8:  ['1 of 4','Your home'],
   9:  ['1 of 4','Your home'],   10: ['1 of 4','Your home'],
   11: ['1 of 4','Your home'],   12: ['1 of 4','Your home'],
-  13: ['1 of 4','Your home'],   14: ['2 of 4','Your options'],
-  15: ['3 of 4','Your details'],16: ['4 of 4','Sent'],
+  13: ['1 of 4','Your home'],   14: ['1 of 4','Your home'],
+  15: ['2 of 4','Your options'], 16: ['3 of 4','Your details'],
+  17: ['4 of 4','Sent'],
 };
 
-const JOURNEY_LAST_QSTEP = 13; // last "question" step before results
+const JOURNEY_LAST_QSTEP = 14; // last "question" step before results
 const JOURNEY_CHARS = {
   rico:  { src: '/img/bc27847d96.webp',  name: 'Rico'  },
   atlas: { src: '/img/a88908a615.webp', name: 'Atlas' },
@@ -1051,13 +1078,13 @@ const JOURNEY_CHARS = {
 };
 const JOURNEY_TIPS = [
   { char:'rico',  text:"<b>Rico</b> is reviewing your answers to find the best options." },
-  { char:'rico',  text:"<b>Rico:</b> \"The more I know about your home, the more accurate your guide price.\"" },
+  { char:'rico',  text:"<b>Rico:</b> \"The more I know about your home, the more accurate your price.\"" },
   { char:'rico',  text:"<b>Rico</b> is comparing boiler sizes that suit your household." },
   { char:'atlas', text:"<b>Atlas</b> is checking everything meets UK safety standards." },
   { char:'atlas', text:"<b>Atlas:</b> \"We only pass your request to properly registered installers.\"" },
   { char:'atlas', text:"<b>Atlas</b> is making sure your request goes to properly registered installers." },
   { char:'dash',  text:"<b>Dash</b> is checking which local installers cover your postcode." },
-  { char:'dash',  text:"<b>Dash:</b> \"Almost there — your guide price is on its way.\"" },
+  { char:'dash',  text:"<b>Dash:</b> \"Almost there — your price is on its way.\"" },
   { char:'dash',  text:"<b>Dash</b> is looking for installers who cover your area." }
 ];
 
@@ -1072,7 +1099,7 @@ function updateJourney(n) {
 
   const tip = JOURNEY_TIPS[(n-1) % JOURNEY_TIPS.length];
   const charData = JOURNEY_CHARS[tip.char];
-  document.getElementById('journey-pct').textContent = pct + '% of the way to your guide price';
+  document.getElementById('journey-pct').textContent = pct + '% of the way to your price';
 
   const charPop = document.getElementById('journey-char-pop');
   const charImg = document.getElementById('journey-char-img');
@@ -1113,13 +1140,13 @@ function go(n) {
 
   // CTA bar — only show on details screen
   const cta = document.getElementById('cta');
-  cta.style.display = n === 15 ? 'flex' : 'none';
-  if (n === 15) {
+  cta.style.display = n === 16 ? 'flex' : 'none';
+  if (n === 16) {
     document.getElementById('cta-amt').textContent = chosenPrice;
     document.querySelector('#cta .cta-lhs').style.display = chosenPrice ? 'flex' : 'none';
   }
 
-  if (n === 14) renderResults();
+  if (n === 15) renderResults();
   updateJourney(n);
 }
 
@@ -1129,6 +1156,18 @@ function goBack() { if (step > 1) go(step - 1); }
 var PT = window.ECCO_BOILER_PRICES;
 var Q = {}, QT = {};                     // answers by key, and the label text shown
 var X = { smart: false, flush: false, trv: 0, rads: 0 };
+var MOVES = {
+  same:   { label: 'Same position',           key: 'positionSame' },
+  newpos: { label: 'Same room, new position', key: 'positionSameRoomNew' },
+  room:   { label: 'A different room',        key: 'positionOtherRoom' },
+  loft:   { label: 'Into the loft',           key: 'positionLoft' }
+};
+function moveNow() { return MOVES[Q.move] ? Q.move : 'same'; }
+function moveAmt() { return PT.adds[MOVES[moveNow()].key] || 0; }
+['same','newpos','room','loft'].forEach(function (k) {
+  var el = document.getElementById('mv-' + k), a = PT.adds[MOVES[k].key] || 0;
+  if (el) el.textContent = a ? '+' + gbp(a) : 'No extra cost';
+});
 var TYPE_LABEL = { combi: 'Combi', system: 'System', regular: 'Regular' };
 var results = [];
 
@@ -1148,6 +1187,7 @@ function sizeNow() {
 }
 function autoAdds() {
   var a = 0, notes = [];
+  if (moveAmt()) { a += moveAmt(); notes.push(MOVES[moveNow()].label); }
   if (Q.fuel === 'lpg' && PT.adds.lpgKit) { a += PT.adds.lpgKit; notes.push('LPG conversion kit'); }
   if (Q.flue === 'roof') { a += PT.adds.flueVertical; notes.push('vertical (roof) flue'); }
   return { total: a, notes: notes };
@@ -1176,7 +1216,7 @@ function renderResults() {
     cards.innerHTML = ''; add.style.display = 'none'; asm.style.display = 'none'; nopr.style.display = 'block';
     var why = Q.type === 'back' ? 'a back boiler' : (Q.fuel === 'oil' ? 'an oil boiler' : 'your boiler');
     nopr.innerHTML = '<h3>We need a quick look before we can price this</h3>' +
-      '<p>We can\'t give a guide price online for ' + why + '. A local installer will contact you to talk it through and arrange a survey. No obligation.</p>' +
+      '<p>We can\'t give a price online for ' + why + '. A local installer will contact you to talk it through and arrange a survey. No obligation.</p>' +
       '<button class="pc-btn" onclick="pickNone()">Send my request &rarr;</button>';
     return;
   }
@@ -1199,19 +1239,26 @@ function renderResults() {
       '<div class="feat">Manufacturer warranty: ' + r.warranty + ' years</div>' +
       '<div class="feat-plain">Includes standard installation, a wireless programmable thermostat and a chemical system flush</div>' +
       '</div></div>' +
-      '<div class="pc-price"><div class="pc-price-lbl">Guide price including installation and VAT:</div>' +
+      '<div class="pc-price"><div class="pc-price-lbl">Price including installation and VAT:</div>' +
       '<div class="pc-price-main"><div class="pc-price-today" id="pp-' + i + '">' + gbp(r.base + ex) + '</div></div>' +
       '<button class="pc-btn" onclick="pickIdx(' + i + ')">Request this boiler &rarr;</button></div></div>';
   }).join('');
-  var notes = '<b>This guide price assumes:</b><ul>' +
+  var mv = moveNow(), mva = moveAmt();
+  var posTxt = mv === 'same' ? 'the new boiler goes in the same place' :
+    mv === 'newpos' ? 'the new boiler stays in the same room but moves to a new position (' + gbp(mva) + ' included)' :
+    mv === 'room' ? 'the new boiler moves to a different room (' + gbp(mva) + ' included)' :
+                    'the new boiler moves into the loft (' + gbp(mva) + ' included)';
+  var flueTxt = Q.flue === 'roof' ? 'a vertical (roof) flue (' + gbp(PT.adds.flueVertical) + ' included)' : 'a flue straight through the wall';
+  var lpgTxt = (Q.fuel === 'lpg' && PT.adds.lpgKit) ? ', and an LPG conversion kit (' + gbp(PT.adds.lpgKit) + ' included)' : '';
+  var notes = '<b>This price assumes:</b><ul>' +
     '<li>a like-for-like swap: your new boiler is the same type as the one you have</li>' +
-    '<li>the new boiler goes in the same place' + (Q.flue === 'roof' ? ', with a vertical (roof) flue included' : ', with a flue straight through the wall') + (Q.fuel === 'lpg' && PT.adds.lpgKit ? ' and an LPG conversion kit' : '') + '</li>' +
+    '<li>' + posTxt + ', with ' + flueTxt + lpgTxt + '</li>' +
     '<li>no scaffold, flue extensions, condensate pump or gas pipe changes</li></ul>' +
     'Your installer checks all of this and confirms your final price. No surprises.';
   if (Q.type === 'combi' && ((+Q.bath || 0) + (+Q.shower || 0)) >= 3)
     notes += '<br><b>Heads up:</b> with 3 or more baths or showers a combi may not keep up, so your installer may suggest a system boiler instead.';
   asm.innerHTML = notes;
-  add.innerHTML = '<h3>Optional extras</h3><p class="ad-sub">Tick any you want. Your guide price updates.</p>' +
+  add.innerHTML = '<h3>Optional extras</h3><p class="ad-sub">Tick any you want. Your price updates.</p>' +
     '<div class="ad-row"><label><input type="checkbox" onchange="setX(\'smart\',this.checked)"' + (X.smart ? ' checked' : '') + '>Smart thermostat (instead of the wireless programmable one)</label><span class="ad-p">+' + gbp(PT.adds.smartThermostat) + '</span></div>' +
     '<div class="ad-row"><label><input type="checkbox" onchange="setX(\'flush\',this.checked)"' + (X.flush ? ' checked' : '') + '>Powerflush (instead of the chemical flush)</label><span class="ad-p">+' + gbp(PT.adds.powerflush) + '</span></div>' +
     '<div class="ad-row"><span>New radiator valves <span class="ad-p">' + gbp(PT.adds.trvEach) + ' each</span></span><span class="ad-step"><button type="button" onclick="stepX(\'trv\',-1)">&minus;</button><span id="x-trv">' + X.trv + '</span><button type="button" onclick="stepX(\'trv\',1)">+</button></span></div>' +
@@ -1229,24 +1276,25 @@ function pickIdx(i) {
   var r = results[i], total = r.base + extrasTotal();
   chosenProduct = r.model; chosenPrice = gbp(total); chosenExact = Math.round(total * 100) / 100;
   chosenMeta = { brand: r.brand, size: sizeNow(), boiler_type: Q.type, fuel: Q.fuel, flue: Q.flue, extras: extrasList() };
+  chosenMeta.boiler_moving = MOVES[moveNow()].label; chosenMeta.boiler_moving_amount = moveAmt();
   document.getElementById('conf-p').textContent = r.model;
-  document.getElementById('conf-price').textContent = chosenPrice + ' (guide, inc VAT)';
-  go(15);
+  document.getElementById('conf-price').textContent = chosenPrice + ' inc VAT, confirmed by your installer after a survey';
+  go(16);
 }
 function pickNone() {
   chosenProduct = 'No online price: installer survey needed'; chosenPrice = ''; chosenExact = 0;
-  chosenMeta = { boiler_type: Q.type, fuel: Q.fuel, flue: Q.flue };
+  chosenMeta = { boiler_type: Q.type, fuel: Q.fuel, flue: Q.flue, boiler_moving: MOVES[moveNow()].label };
   document.getElementById('conf-p').textContent = 'Survey needed before a price can be given';
   document.getElementById('conf-price').textContent = 'Confirmed by your installer';
-  go(15);
+  go(16);
 }
 
 function sendLead(btn) {
   var extra = { chosen_product: chosenProduct, guide_price_inc_vat: chosenPrice, guide_price_exact: chosenExact || '',
     price_table_date: PT.generated, bathrooms_plus_showers: (+Q.bath || 0) + (+Q.shower || 0), radiators_band: QT.rad || '' };
-  Object.keys(chosenMeta).forEach(function (k) { if (chosenMeta[k]) extra[k] = chosenMeta[k]; });
+  Object.keys(chosenMeta).forEach(function (k) { if (chosenMeta[k] || chosenMeta[k] === 0) extra[k] = chosenMeta[k]; });
   EccoLeads.submit({ flow: 'Boiler', contact: document.getElementById('lead-details'), button: btn,
-    extra: extra, onSuccess: function () { go(16); } });
+    extra: extra, onSuccess: function () { go(17); } });
 }
 EccoLeads.addConsent(document.getElementById('lead-details'));
 
