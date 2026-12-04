@@ -42,8 +42,13 @@ var LEAD_FORM_ENDPOINT = 'https://api.web3forms.com/submit';
     l.className = 'lead-consent';
     l.style.cssText = 'display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.5;color:var(--muted,#5b6b80);margin-top:14px;cursor:pointer;';
     l.innerHTML = '<input type="checkbox" class="lead-consent-chk" style="margin-top:3px;flex-shrink:0;width:auto;">' +
-      '<span>' + (text || 'I agree that Ecco can share my details with one or more local installers so they can quote for this work.') + ' See our <a href="privacy.html" target="_blank" style="color:var(--blue,#0088bb);text-decoration:underline;">privacy notice</a>.</span>';
+      '<span>' + (text || 'I agree that Ecco can share my details with the local contractor appointed for this work so they can survey and quote.') + '</span>';
     root.appendChild(l);
+    var tm = document.createElement('p');
+    tm.className = 'lead-terms';
+    tm.style.cssText = 'font-size:13px;line-height:1.5;color:var(--muted,#5b6b80);margin:10px 0 0;';
+    tm.innerHTML = 'By sending this you agree to our <a href="terms.html" target="_blank" style="color:var(--blue,#0088bb);text-decoration:underline;">Terms of Use</a> and <a href="privacy.html" target="_blank" style="color:var(--blue,#0088bb);text-decoration:underline;">Privacy Notice</a>.';
+    root.appendChild(tm);
     var m = document.createElement('div');
     m.className = 'lead-msg';
     m.setAttribute('role', 'alert');
@@ -65,7 +70,7 @@ var LEAD_FORM_ENDPOINT = 'https://api.web3forms.com/submit';
     };
     if (!contact.first_name && !pickByType(root, 'input[name="name"]')) { msg(root, 'Please add your name.'); return Promise.resolve(false); }
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(contact.email)) { msg(root, 'Please add a valid email address.'); return Promise.resolve(false); }
-    if (opts.requirePhone !== false && !contact.phone) { msg(root, 'Please add a mobile number so the installer can reach you.'); return Promise.resolve(false); }
+    if (opts.requirePhone !== false && !contact.phone) { msg(root, 'Please add a mobile number so we and your contractor can reach you.'); return Promise.resolve(false); }
     var chk = root.querySelector('.lead-consent-chk');
     if (opts.requireConsent !== false && (!chk || !chk.checked)) { msg(root, 'Please tick the box to confirm you agree.'); return Promise.resolve(false); }
     msg(root, '');
