@@ -86,7 +86,7 @@ export default async function handler(req, res) {
     });
     // Roof fit = our area calc, but never more than Google actually laid out (sanity ceiling)
     const roofFitPanels = Math.min(areaFitPanels || googleFitPanels, googleFitPanels || areaFitPanels);
-    // Sensible domestic default (BOXT-style right-sizing), capped by what the roof fits.
+    // Sensible domestic default (modest right-sizing), capped by what the roof fits.
     const DEFAULT_SYSTEM = 10;                 // standard ~4kW starting system
     const recommendedPanels = Math.min(DEFAULT_SYSTEM, roofFitPanels);
     // Find the Google config closest to our recommended panel count for accurate production.
