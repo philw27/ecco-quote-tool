@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Free home energy &amp; boiler quotes in the North West | Ecco</title>
-<meta name="description" content="Ecco is a free service matching North West England homeowners with vetted local installers for boilers, heat pumps, rewires and solar. Get a guide price online in minutes.">
+<title>Free rewire &amp; boiler quotes in the North West | Ecco</title>
+<meta name="description" content="Ecco is a free service matching North West England homeowners with vetted local installers for rewires, boilers and heat pumps. Get a clear price online in minutes.">
 <link rel="canonical" href="https://ecco-quote-tool.vercel.app/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Ecco">
-<meta property="og:title" content="Free home energy &amp; boiler quotes in the North West | Ecco"><meta property="og:description" content="Ecco is a free service matching North West England homeowners with vetted local installers for boilers, heat pumps, rewires and solar. Get a guide price online in minutes.">
+<meta property="og:title" content="Free rewire &amp; boiler quotes in the North West | Ecco"><meta property="og:description" content="Ecco is a free service matching North West England homeowners with vetted local installers for rewires, boilers and heat pumps. Get a clear price online in minutes.">
 <meta property="og:url" content="https://ecco-quote-tool.vercel.app/"><meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary">
 <script defer src="/_vercel/insights/script.js"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ecco-quote-tool.vercel.app/#org", "name": "Ecco", "url": "https://ecco-quote-tool.vercel.app/"}, {"@type": "WebSite", "@id": "https://ecco-quote-tool.vercel.app/#site", "name": "Ecco", "url": "https://ecco-quote-tool.vercel.app/", "publisher": {"@id": "https://ecco-quote-tool.vercel.app/#org"}}, {"@type": "Service", "name": "Free home installer quote matching", "serviceType": ["Boiler replacement", "Air source heat pump installation", "House rewiring", "Solar panel installation"], "provider": {"@id": "https://ecco-quote-tool.vercel.app/#org"}, "areaServed": {"@type": "Place", "name": "North West England"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP", "description": "Free, no-obligation quote matching for homeowners"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ecco-quote-tool.vercel.app/#org", "name": "Ecco", "url": "https://ecco-quote-tool.vercel.app/"}, {"@type": "WebSite", "@id": "https://ecco-quote-tool.vercel.app/#site", "name": "Ecco", "url": "https://ecco-quote-tool.vercel.app/", "publisher": {"@id": "https://ecco-quote-tool.vercel.app/#org"}}, {"@type": "Service", "name": "Free home installer quote matching", "serviceType": ["House rewiring", "Boiler replacement", "Air source heat pump installation"], "provider": {"@id": "https://ecco-quote-tool.vercel.app/#org"}, "areaServed": {"@type": "Place", "name": "North West England"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP", "description": "Free, no-obligation quote matching for homeowners"}}]}</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
@@ -260,6 +260,7 @@ p, li { max-width: 62ch; }   /* ~readable line length */
   overflow: hidden; text-decoration: none; display: block;
   transition: box-shadow .2s, transform .2s;
 }
+.svc-card.svc-featured { border: 2px solid var(--red); }
 .svc-card:hover { box-shadow: 0 8px 32px rgba(0,0,0,.09); transform: translateY(-2px); }
 
 .svc-img {
@@ -271,7 +272,6 @@ p, li { max-width: 62ch; }   /* ~readable line length */
 .svc-img img { width: 100%; height: 100%; object-fit: cover; }
 .c-boiler { background: linear-gradient(135deg,#0b1e38,#1e3866); }
 .c-rewire { background: linear-gradient(135deg,#7f1d1d,#b91c1c); }
-.c-solar  { background: linear-gradient(135deg,#78350f,#d97706); }
 .c-ashp   { background: linear-gradient(135deg,#064e3b,#059669); }
 
 .svc-body { padding: 20px 20px 22px; }
@@ -282,7 +282,6 @@ p, li { max-width: 62ch; }   /* ~readable line length */
 }
 .t-boiler { background: var(--blue-l); color: var(--blue); }
 .t-rewire { background: var(--red-l);  color: var(--red); }
-.t-solar  { background: var(--amber-l); color: #b45309; }
 .t-ashp   { background: var(--green-l); color: var(--green); }
 
 .svc-card h3 { margin-bottom: 6px; }
@@ -523,6 +522,9 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
   .svc-grid {
     display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
   }
+  .svc-card.svc-featured { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; }
+  .svc-card.svc-featured .svc-img { height: 100%; min-height: 240px; }
+  .svc-card.svc-featured .svc-body { display: flex; flex-direction: column; justify-content: center; }
 
   .how-steps { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 40px; }
   .how-step { flex-direction: column; }
@@ -595,7 +597,7 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
   <div class="trust-inner">
     <div class="ti"><div class="ti-dot">✓</div>Free to use</div>
     <div class="ti"><div class="ti-dot">✓</div>Trusted local installers</div>
-    <div class="ti"><div class="ti-dot">✓</div>Instant guide prices</div>
+    <div class="ti"><div class="ti-dot">✓</div>Clear prices up front</div>
     <div class="ti"><div class="ti-dot">✓</div>No obligation</div>
   </div>
 </div>
@@ -605,6 +607,7 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
   <div class="nav-inner">
     <a href="index.html" class="logo">Ecco<span>.</span></a>
     <ul class="nav-links">
+      <li><a href="ecco-rewire.html">Rewire quote</a></li>
       <li><a href="#services">Services</a></li>
       <li><a href="how-it-works.html">How it works</a></li>
       <li><a href="why-ecco.html">Why Ecco</a></li>
@@ -620,13 +623,14 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
       </li>
     </ul>
     <div class="nav-right">
-      <a href="#quote" class="btn btn-blue">Get your guide price</a>
+      <a href="#services" class="btn btn-blue">Get a quote</a>
       <button class="nav-burger" id="nav-burger" aria-label="Menu" onclick="toggleMobileMenu()">
         <span></span><span></span><span></span>
       </button>
     </div>
   </div>
   <nav class="mobile-menu" id="mobile-menu">
+    <a href="ecco-rewire.html">Rewire quote</a>
     <a href="#services">Services</a>
     <a href="how-it-works.html">How it works</a>
     <a href="why-ecco.html">Why Ecco</a>
@@ -653,11 +657,11 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
   <div class="hero-inner">
     <div>
       <div class="label hero-label">Trusted local installers · the North West</div>
-      <h1 class="h1" style="margin-bottom:14px;">Boilers, rewires, solar &amp; heat pumps, sorted by local installers</h1>
-      <p class="hero-sub">Tell us about your home in a few minutes, see a guide price, and we'll pass your request to a trusted local installer in the North West. Free to use, no obligation.</p>
+      <h1 class="h1" style="margin-bottom:14px;">House rewires, sorted by trusted local electricians</h1>
+      <p class="hero-sub">Tell us about your home in a few minutes, get a clear rewire price, and we'll pass your request to a trusted local electrician in the North West. Boilers and heat pumps too. Free to use, no obligation.</p>
       <div class="hero-btns">
-        <a href="#quote" class="btn btn-blue">Get your guide price →</a>
-        <a href="#how" class="btn btn-outline">How it works</a>
+        <a href="ecco-rewire.html" class="btn btn-blue">Get your rewire quote →</a>
+        <a href="ecco-quote.html" class="btn btn-outline">Need a boiler instead?</a>
       </div>
       <div class="hero-stats">
         <div class="stat"><span class="stat-n">Free</span><span class="stat-l">To use</span></div>
@@ -670,13 +674,12 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
     <div class="hero-widget">
       <div class="widget-inner">
         <div class="qb-title" style="margin-bottom:4px;">Get your instant quote</div>
-        <div class="qb-sub" style="margin-bottom:18px;">Takes 2 minutes. Guide price online; your installer will confirm with a quick survey.</div>
+        <div class="qb-sub" style="margin-bottom:18px;">Takes 2 minutes. Your price online where we can; your installer will confirm it with a quick survey.</div>
         <div class="q-block" style="padding:0 0 14px;">
           <div class="q-lbl"><div class="q-num">1</div>What do you need?</div>
           <div class="q-opts">
-            <button class="q-opt on" data-url="ecco-quote.html">🔥 Boiler</button>
-            <button class="q-opt" data-url="ecco-rewire.html">⚡ Rewire</button>
-            <button class="q-opt" data-url="ecco-solar.html">☀️ Solar</button>
+            <button class="q-opt on" data-url="ecco-rewire.html">⚡ Rewire</button>
+            <button class="q-opt" data-url="ecco-quote.html">🔥 Boiler</button>
             <button class="q-opt" data-url="ecco-ashp.html">🌿 Heat Pump</button>
           </div>
         </div>
@@ -689,7 +692,7 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
             <button class="q-opt">Flat</button>
           </div>
         </div>
-        <button class="qb-submit" style="margin-top:14px;" onclick="heroGo()">See my guide price →</button>
+        <button class="qb-submit" style="margin-top:14px;" onclick="heroGo()">Get my quote →</button>
       </div>
     </div>
   </div>
@@ -703,9 +706,9 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
       <span class="p-logo">Worcester Bosch</span>
       <span class="p-logo">Vaillant</span>
       <span class="p-logo">Viessmann</span>
-      <span class="p-logo">SolarEdge</span>
+      <span class="p-logo">Baxi</span>
+      <span class="p-logo">Glow-worm</span>
       <span class="p-logo">Daikin</span>
-      <span class="p-logo">Tesla Powerwall</span>
     </div>
   </div>
 </div>
@@ -715,49 +718,35 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
   <div class="wrap">
     <div class="sec-head">
       <div class="label">What we install</div>
-      <h2 class="h2">Four services. One trusted platform.</h2>
-      <p class="body" style="margin-top:6px;">Pick the job, see a guide price, and a local installer takes it from there. No hidden costs.</p>
+      <h2 class="h2">Three services. One trusted platform.</h2>
+      <p class="body" style="margin-top:6px;">Pick the job, get your quote, and a local installer takes it from there. No hidden costs.</p>
     </div>
     <div class="svc-grid">
+
+      <a href="ecco-rewire.html" class="svc-card svc-featured">
+        <div class="svc-img c-rewire"><img loading="lazy" decoding="async" src="/img/9d49ac5ab7.webp" alt="Rewire installation" style="width:100%;height:100%;object-fit:cover;">
+        </div>
+        <div class="svc-body">
+          <span class="svc-tag t-rewire">Featured</span>
+          <h3 class="h3">Full Rewire</h3>
+          <p class="svc-desc">Complete domestic rewire with new consumer unit. Tested and certified to BS7671. Carried out by qualified local electricians. EIC certificate on completion.</p>
+          <div class="svc-foot">
+            <div><div class="svc-from-lbl">Price from</div><div class="svc-price">£2,800</div></div>
+            <span class="svc-cta">Get your rewire quote →</span>
+          </div>
+        </div>
+      </a>
 
       <a href="ecco-quote.html" class="svc-card">
         <div class="svc-img c-boiler"><img src="/img/b14be41f2b.webp" alt="Boiler installation" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="svc-body">
-          <span class="svc-tag t-boiler">Most popular</span>
+          <span class="svc-tag t-boiler">Gas &amp; heating</span>
           <h3 class="h3">New Boiler</h3>
           <p class="svc-desc">A-rated combi or system boiler, fully installed and commissioned. Worcester Bosch, Baxi and Glow-worm options.</p>
           <div class="svc-foot">
-            <div><div class="svc-from-lbl">Guide price from</div><div class="svc-price" id="boiler-from">£1,861</div></div>
-            <span class="svc-cta">Get a guide price →</span>
-          </div>
-        </div>
-      </a>
-
-      <a href="ecco-rewire.html" class="svc-card">
-        <div class="svc-img c-rewire"><img loading="lazy" decoding="async" src="/img/9d49ac5ab7.webp" alt="Rewire installation" style="width:100%;height:100%;object-fit:cover;">
-        </div>
-        <div class="svc-body">
-          <span class="svc-tag t-rewire">Electrical</span>
-          <h3 class="h3">Full Rewire</h3>
-          <p class="svc-desc">Complete domestic rewire with new consumer unit. Tested and certified to BS7671. Carried out by qualified local electricians. EIC certificate on completion.</p>
-          <div class="svc-foot">
-            <div><div class="svc-from-lbl">Guide price from</div><div class="svc-price">£2,800</div></div>
-            <span class="svc-cta">Get a guide price →</span>
-          </div>
-        </div>
-      </a>
-
-      <a href="ecco-solar.html" class="svc-card">
-        <div class="svc-img c-solar"><img loading="lazy" decoding="async" src="/img/120282274e.webp" alt="Solar panel installation" style="width:100%;height:100%;object-fit:cover;">
-        </div>
-        <div class="svc-body">
-          <span class="svc-tag t-solar">Renewable</span>
-          <h3 class="h3">Solar Panels</h3>
-          <p class="svc-desc">Solar PV with optional battery storage. Get a design based on your roof. Reduce bills from day one and earn on the smart export tariff.</p>
-          <div class="svc-foot">
-            <div><div class="svc-from-lbl">Fixed price</div><div class="svc-price" style="font-size:1rem">sent by your installer</div></div>
-            <span class="svc-cta">Get a guide price →</span>
+            <div><div class="svc-from-lbl">Price from</div><div class="svc-price" id="boiler-from">£1,861</div></div>
+            <span class="svc-cta">Get your boiler price →</span>
           </div>
         </div>
       </a>
@@ -771,7 +760,7 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
           <p class="svc-desc">Up to £7,500 via the Boiler Upgrade Scheme, if eligible — your installer applies on your behalf. 300% efficient, low-carbon heating.</p>
           <div class="svc-foot">
             <div><div class="svc-from-lbl">Fixed price</div><div class="svc-price" style="font-size:1rem">sent by your installer</div></div>
-            <span class="svc-cta">Get a guide price →</span>
+            <span class="svc-cta">Get a quote →</span>
           </div>
         </div>
       </a>
@@ -856,11 +845,11 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
 
 <!-- CTA BANNER -->
 <section class="cta-banner">
-  <h2 class="h2">Ready? Get your guide price in 3 minutes.</h2>
-  <p class="body" style="max-width:38ch;">No obligations. An honest guide price online; your installer will confirm with a quick survey.</p>
+  <h2 class="h2">Ready? Get your quote in 3 minutes.</h2>
+  <p class="body" style="max-width:38ch;">No obligations. An honest price online where we can; your installer will confirm it with a quick survey.</p>
   <div class="cta-form">
     <input class="cta-input" type="text" placeholder="Enter your postcode">
-    <button class="cta-btn" onclick="window.location.href='#quote'">Get my quote →</button>
+    <button class="cta-btn" onclick="window.location.href='#services'">Get my quote →</button>
   </div>
 </section>
 
@@ -868,17 +857,15 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
 <footer>
   <div style="max-width:var(--max);margin:0 auto;">
     <a href="index.html" class="logo ft-logo">Ecco<span style="color:var(--blue)">.</span></a>
-    <p class="ft-desc">Ecco matches homeowners across the North West with trusted local installers for boilers, rewires, solar panels and heat pumps. Free to use, no obligation.</p>
+    <p class="ft-desc">Ecco matches homeowners across the North West with trusted local installers for rewires, boilers and heat pumps. Free to use, no obligation.</p>
     <div class="ft-cols">
       <div class="ft-col">
         <h5>Services</h5>
         <ul>
-          <li><a href="ecco-quote.html">New Boilers</a></li>
           <li><a href="ecco-rewire.html">Full Rewires</a></li>
-          <li><a href="ecco-solar.html">Solar Panels</a></li>
+          <li><a href="ecco-quote.html">New Boilers</a></li>
           <li><a href="ecco-ashp.html">Heat Pumps</a></li>
-          <li><a href="ecco-solar.html">Battery Storage</a></li>
-          <li><a href="ecco-care.html">Boiler Service</a></li>
+          <li><a href="ecco-care.html">Ecco Care</a></li>
         </ul>
       </div>
       <div class="ft-col">
@@ -921,14 +908,14 @@ document.querySelectorAll('.q-opts').forEach(group => {
 function heroGo() {
   const selected = document.querySelector('.hero-widget .q-opt.on[data-url]');
   if (selected) window.location.href = selected.dataset.url;
-  else window.location.href = 'ecco-quote.html';
+  else window.location.href = 'ecco-rewire.html';
 }
 
 // Quote section widget — route to selected service
 function quoteGo() {
   const selected = document.querySelector('.quote-box .q-opt.on[data-url]');
   if (selected) window.location.href = selected.dataset.url;
-  else window.location.href = 'ecco-quote.html';
+  else window.location.href = 'ecco-rewire.html';
 }
 </script>
 <script>
