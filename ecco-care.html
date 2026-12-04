@@ -641,7 +641,7 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
     <div class="care-hero-txt">
       <div class="eyebrow">Ecco Care</div>
       <h1>Keep your home in safe hands, all year round</h1>
-      <p>We're planning annual servicing and compliance for the systems in your home, with an indicative monthly guide. Ecco Care isn't available yet — pick what you've got to see a guide price and register your interest.</p>
+      <p>We're planning annual servicing and compliance for the systems in your home,. Ecco Care isn't available yet — pick what you've got to see a guide price and register your interest.</p>
     </div>
     <div class="care-hero-char"><img src="/img/9227b5048f.webp" alt="Otis"></div>
   </div>
@@ -649,7 +649,7 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
 
 <div class="builder">
   <h2>Build your plan</h2>
-  <div class="builder-sub">Tick the systems in your home to see an indicative monthly guide. Ecco Care isn't available yet — register your interest below.</div>
+  <div class="builder-sub">Tick the systems in your home to register your interest. Ecco Care isn't available yet — register your interest below.</div>
   <div class="care-toggle">
     <button id="t-home" class="on" onclick="setMode('homeowner')">Homeowner</button>
     <button id="t-land" onclick="setMode('landlord')">Landlord</button>
@@ -660,8 +660,8 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
 <div class="summary">
   <div class="summary-inner">
     <div>
-      <div class="summary-lbl">Indicative monthly guide</div>
-      <div class="summary-price" id="sum-price" style="display:none;">£0<small>/mo</small></div>
+      <div class="summary-lbl">Your selection</div>
+      <div class="summary-price" id="sum-price" style="display:none;font-size:1.1rem;"></div>
       <div class="summary-empty" id="sum-empty">Select a system to start</div>
     </div>
     <a href="#care-lead" class="btn btn-blue" id="sum-btn" style="display:none;" onclick="openCareLead(event)">Register interest →</a>
@@ -687,7 +687,7 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
     <div class="care-react-char"><img src="/img/0126222d4b.webp" alt="Bruno"></div>
     <h3>What we're planning</h3>
     <ul>
-      <li>Two electrical call-outs a year with the call-out fee waived (normally £80 each)</li>
+      <li>Two electrical call-outs a year with the call-out fee waived (normally charged)</li>
       <li>Priority booking — Ecco Care members go to the front of the queue</li>
     </ul>
   </div>
@@ -710,7 +710,7 @@ footer { background: var(--navy); padding: 48px var(--px) 32px; }
     </div>
     <div class="join-step">
       <div class="join-icn">2</div>
-      <div><h4>Electrical cover needs a valid EICR</h4><p>If we didn't wire it (or it's been more than 30 days), your electrics need a satisfactory EICR before joining — £220, which is also your electrical safety certificate. Pass it and you're on.</p></div>
+      <div><h4>Electrical cover needs a valid EICR</h4><p>If we didn't wire it (or it's been more than 30 days), your electrics need a satisfactory EICR before joining. The EICR is also your electrical safety certificate. Pass it and you're on.</p></div>
     </div>
     <div class="join-step">
       <div class="join-icn">3</div>
@@ -771,16 +771,16 @@ function toggleMobileMenu(){document.getElementById('nav-burger').classList.togg
 
 const PLANS={
  homeowner:[
-  {id:'elec',name:'Electrical',price:7,desc:'Full EICR every 5 years (your electrical safety certificate), spread across your monthly plan.'},
-  {id:'gas',name:'Gas',price:8,desc:'Annual gas safety check by a Gas Safe registered engineer.'},
-  {id:'solar',name:'Solar PV',price:10,desc:'Annual performance check &amp; monitoring; full electrical service every 5 years.'},
-  {id:'ashp',name:'Heat Pump',price:12,desc:'Annual heat pump service with remote diagnostics &amp; monitoring.'}
+  {id:'elec',name:'Electrical',desc:'Full EICR every 5 years (your electrical safety certificate), spread across your monthly plan.'},
+  {id:'gas',name:'Gas',desc:'Annual gas safety check by a Gas Safe registered engineer.'},
+  {id:'solar',name:'Solar PV',desc:'Annual performance check &amp; monitoring; full electrical service every 5 years.'},
+  {id:'ashp',name:'Heat Pump',desc:'Annual heat pump service with remote diagnostics &amp; monitoring.'}
  ],
  landlord:[
-  {id:'lelec',name:'Landlord Electrical',price:8,desc:'EICR certificate every 5 years — your legal landlord requirement, spread monthly.'},
-  {id:'lgas',name:'Landlord Gas',price:11,desc:'Annual Landlord Gas Safety Record (CP12) — legally required.'},
-  {id:'solar',name:'Solar PV',price:10,desc:'Annual performance check &amp; monitoring; full service every 5 years.'},
-  {id:'ashp',name:'Heat Pump',price:12,desc:'Annual heat pump service with remote diagnostics.'}
+  {id:'lelec',name:'Landlord Electrical',desc:'EICR certificate every 5 years — your legal landlord requirement, spread monthly.'},
+  {id:'lgas',name:'Landlord Gas',desc:'Annual Landlord Gas Safety Record (CP12) — legally required.'},
+  {id:'solar',name:'Solar PV',desc:'Annual performance check &amp; monitoring; full service every 5 years.'},
+  {id:'ashp',name:'Heat Pump',desc:'Annual heat pump service with remote diagnostics.'}
  ]
 };
 let mode='homeowner';
@@ -797,7 +797,7 @@ function renderMods(){
  PLANS[mode].forEach(m=>{
   const d=document.createElement('div');d.className='mod';d.onclick=()=>toggleMod(m.id);
   d.id='mod-'+m.id;
-  d.innerHTML=`<div class="mod-check"></div><h3>${m.name}</h3><div class="mod-price">£${m.price}<span>/mo</span></div><p>${m.desc}</p>`;
+  d.innerHTML=`<div class="mod-check"></div><h3>${m.name}</h3><p>${m.desc}</p>`;
   g.appendChild(d);
  });
 }
@@ -807,14 +807,13 @@ function toggleMod(id){
  updateSummary();
 }
 function updateSummary(){
- let total=0;
- PLANS[mode].forEach(m=>{if(selected.has(m.id))total+=m.price;});
+ const total=PLANS[mode].filter(m=>selected.has(m.id)).length;
  const priceEl=document.getElementById('sum-price');
  const emptyEl=document.getElementById('sum-empty');
  const btnEl=document.getElementById('sum-btn');
  if(total===0){priceEl.style.display='none';btnEl.style.display='none';emptyEl.style.display='block';}
  else{priceEl.style.display='block';btnEl.style.display='inline-block';emptyEl.style.display='none';
-  priceEl.innerHTML=`£${total}<small>/mo</small>`;}
+  priceEl.textContent=total+(total===1?' system selected':' systems selected');}
 }
 setMode('homeowner');
 EccoLeads.addConsent(document.getElementById('care-lead-details'),'I agree that Ecco can contact me about Ecco Care if it becomes available.');
@@ -822,7 +821,7 @@ function openCareLead(e){e.preventDefault();var c=document.getElementById('care-
 function sendCareLead(btn){
  var plans=PLANS[mode].filter(function(m){return selected.has(m.id);});
  EccoLeads.submit({flow:'Ecco Care',contact:document.getElementById('care-lead-details'),button:btn,
-  extra:{customer_type:mode,plan_items:plans.map(function(m){return m.name+' (£'+m.price+'/mo)';}).join(', '),guide_monthly_total:document.getElementById('sum-price').textContent},
+  extra:{customer_type:mode,plan_items:plans.map(function(m){return m.name;}).join(', ')},
   onSuccess:function(){btn.style.display='none';document.getElementById('care-lead-done').style.display='block';}});
 }
 </script>
