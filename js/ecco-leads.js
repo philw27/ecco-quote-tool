@@ -1,9 +1,8 @@
-/* Ecco lead delivery — shared by every quote flow and the privacy request form.
+/* Ecco lead delivery - shared by every quote flow and the contact/privacy/care forms.
  *
- * GO-LIVE: Philip creates a free access key at https://web3forms.com using his
- * lead email address, then pastes the key below in place of '24f8ecbd-34aa-45b7-b074-ab73d2764552'.
- * The email address itself never goes in this repo; Web3Forms maps key -> inbox.
- * While the key is '24f8ecbd-34aa-45b7-b074-ab73d2764552', submissions are NOT sent: a console warning is
+ * The Web3Forms access key below maps to Philip's lead inbox on Web3Forms' side, so the
+ * email address itself never appears in this repo or on the site.
+ * If the key is ever set to 'REPLACE_ME', submissions are NOT sent: a console warning is
  * logged and the success screen is still shown so the site can be previewed.
  */
 var LEAD_FORM_ACCESS_KEY = '24f8ecbd-34aa-45b7-b074-ab73d2764552';
@@ -37,13 +36,13 @@ var LEAD_FORM_ENDPOINT = 'https://api.web3forms.com/submit';
   }
   function pickByType(root, sel) { var el = root.querySelector(sel); return el ? el.value.trim() : ''; }
 
-  function addConsent(root) {
+  function addConsent(root, text) {
     if (root.querySelector('.lead-consent')) return;
     var l = document.createElement('label');
     l.className = 'lead-consent';
     l.style.cssText = 'display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.5;color:var(--muted,#5b6b80);margin-top:14px;cursor:pointer;';
     l.innerHTML = '<input type="checkbox" class="lead-consent-chk" style="margin-top:3px;flex-shrink:0;width:auto;">' +
-      '<span>I agree that Ecco can share my details with one or more local installers so they can quote for this work. See our <a href="privacy.html" target="_blank" style="color:var(--blue,#0088bb);text-decoration:underline;">privacy notice</a>.</span>';
+      '<span>' + (text || 'I agree that Ecco can share my details with one or more local installers so they can quote for this work.') + ' See our <a href="privacy.html" target="_blank" style="color:var(--blue,#0088bb);text-decoration:underline;">privacy notice</a>.</span>';
     root.appendChild(l);
     var m = document.createElement('div');
     m.className = 'lead-msg';
@@ -68,7 +67,7 @@ var LEAD_FORM_ENDPOINT = 'https://api.web3forms.com/submit';
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(contact.email)) { msg(root, 'Please add a valid email address.'); return Promise.resolve(false); }
     if (opts.requirePhone !== false && !contact.phone) { msg(root, 'Please add a mobile number so the installer can reach you.'); return Promise.resolve(false); }
     var chk = root.querySelector('.lead-consent-chk');
-    if (opts.requireConsent !== false && (!chk || !chk.checked)) { msg(root, 'Please tick the box to agree to us sharing your details with local installers.'); return Promise.resolve(false); }
+    if (opts.requireConsent !== false && (!chk || !chk.checked)) { msg(root, 'Please tick the box to confirm you agree.'); return Promise.resolve(false); }
     msg(root, '');
 
     var payload = {

@@ -817,7 +817,7 @@ function updateSummary(){
   priceEl.innerHTML=`£${total}<small>/mo</small>`;}
 }
 setMode('homeowner');
-EccoLeads.addConsent(document.getElementById('care-lead-details'));
+EccoLeads.addConsent(document.getElementById('care-lead-details'),'I agree that Ecco can contact me about Ecco Care if it becomes available.');
 function openCareLead(e){e.preventDefault();var c=document.getElementById('care-lead');c.style.display='block';c.scrollIntoView({behavior:'smooth',block:'start'});}
 function sendCareLead(btn){
  var plans=PLANS[mode].filter(function(m){return selected.has(m.id);});
