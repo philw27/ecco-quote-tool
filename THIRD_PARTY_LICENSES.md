@@ -60,6 +60,6 @@ Plus Jakarta Sans, DM Sans and Syne are loaded from Google Fonts under the SIL O
 
 ## Not covered by the licences above
 
-- The Ecco mascots (Bruno, Rico, Otis, Atlas, Dash, Zee), the van, HQ and house renders and the product illustrations on the results cards are Ecco assets supplied by the site owner. They are not covered by the licences above.
+- Mascot artwork (Bruno and others): original artwork created by Philip Winterton using AI image tools; owned by Ecco. The van, HQ and house renders and the product illustrations on the results cards are Ecco assets. They are not covered by the licences above.
 - Four photographs are used under the Canva licence (service-card and heat pump images).
 - The favicon (`favicon.svg`) was drawn for Ecco.
